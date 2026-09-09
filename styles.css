@@ -1883,6 +1883,33 @@ background: radial-gradient(circle at center, #163265 0%, #0A1F44 80%, #163265 1
 }
 
 
+/* ---------- Footer Bottom updated  ---------- */
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.08);
+  margin-top:2.5rem;
+  padding:1.2rem 0 1.4rem;
+  text-align:center;
+}
+
+.footer-credit{
+  margin:0 0 0.45rem;
+  font-size:0.72rem;
+  color:#B9C2B4;
+  letter-spacing:0.03em;
+  font-family:'Montserrat',sans-serif;
+}
+
+.footer-credit span{
+  color:#DFBA73;
+  font-weight:500;
+}
+
+.footer-copyright{
+  margin:0;
+  font-size:0.68rem;
+  color:#8A9E91;
+  letter-spacing:0.03em;
+}
 .container{
  
      background: rgba(0,0,0,0.35);
