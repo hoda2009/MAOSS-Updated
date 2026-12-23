@@ -1,0 +1,2795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maroun Abboud Official Secondary School in Aley, Lebanon — providing quality education, student services, STEAM learning, and opportunities for academic and personal development.">
+
+  <title>Staff — Maroun Abboud Public High School, Aley</title>
+ <link rel="icon" type="image/png" href="./assets/MAOSS-logo-circle.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles-1.css">
+
+  <style>
+
+    /* =========================================================
+       MAOSS — STAFF PAGE
+       Professional Institutional Design
+       ========================================================= */
+
+    :root{
+      --navy:#0d2949;
+      --navy-dark:#071d35;
+      --burgundy:#8C1520;
+      --gold:#d8b56a;
+      --gold-light:#ead7a5;
+      --cream:#f7f5ef;
+      --white:#ffffff;
+      --text:#24303b;
+      --muted:#68717a;
+      --line:#dfe2e5;
+    }
+
+    *{
+      box-sizing:border-box;
+    }
+
+    body{
+      margin:0;
+      font-family:'Montserrat',sans-serif;
+      color:var(--text);
+    }
+
+
+    /* =========================================================
+       HERO
+       ========================================================= */
+
+    .staff-hero{
+      position:relative;
+      min-height:clamp(440px,82vh,760px);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      color:#ffffff;
+    }
+
+    .staff-hero-media{
+      position:absolute;
+      inset:0;
+      z-index:0;
+    }
+
+    .staff-hero-media img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center;
+      display:block;
+    }
+
+    .staff-hero-media::after{
+      content:"";
+      position:absolute;
+      inset:0;
+     background:rgba(0, 0, 0, 0.58);
+    }
+
+    .staff-hero::before{
+      content:"";
+      position:absolute;
+      width:520px;
+      height:520px;
+      border:1px solid rgba(216,181,106,.18);
+      border-radius:50%;
+      right:-180px;
+      bottom:-220px;
+      z-index:1;
+    }
+
+    .staff-hero::after{
+      content:"";
+      position:absolute;
+      width:300px;
+      height:300px;
+      border:1px solid rgba(216,181,106,.12);
+      border-radius:50%;
+      right:30px;
+      bottom:-150px;
+      z-index:1;
+    }
+
+    .staff-hero .hero-inner{
+      position:relative;
+      z-index:3;
+      width:100%;
+    }
+
+    .staff-hero .container{
+      max-width:1200px;
+      margin:0 auto;
+      padding:0 40px;
+    }
+
+    .staff-hero .hero-eyebrow{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom:20px;
+      font-size:13px;
+      font-weight:700;
+      letter-spacing:.16em;
+      text-transform:uppercase;
+      color:var(--gold-light);
+    }
+
+    .staff-hero .hero-eyebrow::before{
+      content:"";
+      width:46px;
+      height:1px;
+      background:var(--gold);
+    }
+
+    .staff-hero h1{
+      margin:0;
+      max-width:800px;
+      font-family:'Montserrat',sans-serif;
+      font-weight:500;
+      /*font-size:clamp(2.2rem,4vw,3.25rem);*/
+      font-size: clamp(2rem, 5.2vw, 3.6rem);
+      line-height:1.1;
+      letter-spacing:-.025em;
+    }
+
+    .staff-hero .hero-lede{
+      max-width:650px;
+      margin:25px 0 0;
+      font-size:clamp(.95rem,1.5vw,1.08rem);
+      line-height:1.8;
+      color:rgba(255,255,255,.84);
+    }
+
+
+    /* =========================================================
+       GENERAL SECTION
+       ========================================================= */
+
+    .staff-section{
+      width:100%;
+      padding:clamp(80px,9vw,125px) 30px;
+    }
+
+    .staff-section.alt-bg{
+      background:var(--cream);
+    }
+
+    .staff-section.dark-section{
+      background:var(--navy);
+      color:#ffffff;
+    }
+
+    .staff-section-inner{
+      width:min(1180px,100%);
+      margin:0 auto;
+    }
+
+
+    /* =========================================================
+       PROFESSIONAL SECTION HEAD
+       ========================================================= */
+
+    .section-head{
+      max-width:760px;
+      margin:0 auto 55px;
+      text-align:center;
+    }
+
+
+    /* =========================================================
+       EYEBROW
+       Consistent with the rest of the website
+       ========================================================= */
+
+    .section-eyebrow{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:14px;
+
+      margin:0 0 18px;
+
+      font-family:'Montserrat',sans-serif;
+      color:#8C1520;
+      font-size:13px;
+      font-weight:700;
+      line-height:1.2;
+      letter-spacing:0.18em;
+      text-transform:uppercase;
+    }
+
+    .section-eyebrow::before,
+    .section-eyebrow::after{
+      content:"";
+      width:42px;
+      height:1px;
+      background:#d8b56a;
+    }
+
+
+    /* =========================================================
+       SECTION TITLE
+       ========================================================= */
+
+    .section-head h2{
+      margin:0;
+      font-family:'Montserrat',sans-serif;
+      font-weight:500;
+      font-size:clamp(2.2rem,4vw,3.25rem);
+      line-height:1.1;
+      letter-spacing:-.025em;
+      color:#0d2949;
+    }
+
+
+    /* =========================================================
+       SECTION DESCRIPTION
+       Does NOT affect the eyebrow
+       ========================================================= */
+
+    .section-head > p:not(.section-eyebrow){
+      margin:20px auto 0;
+      max-width:680px;
+
+      font-family:'Montserrat',sans-serif;
+      font-size:.94rem;
+      font-weight:400;
+      line-height:1.8;
+
+      letter-spacing:normal;
+      text-transform:none;
+
+      color:#68717a;
+    }
+
+
+    /* =========================================================
+       DARK SECTIONS
+       Eyebrow keeps the same burgundy identity
+       ========================================================= */
+
+    .dark-section .section-eyebrow{
+      color:#8C1520;
+    }
+
+    .dark-section .section-head h2{
+      color:#ffffff;
+    }
+
+    .dark-section .section-head > p:not(.section-eyebrow){
+      color:rgba(255,255,255,.72);
+    }
+
+
+    /* =========================================================
+       AT A GLANCE
+       ========================================================= */
+
+    .overview-grid{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      border-top:1px solid  #2e4862;
+      border-bottom:1px solid  #2e4862;
+    }
+
+    .overview-stat{
+      position:relative;
+      padding:38px 24px;
+      text-align:center;
+    }
+
+    .overview-stat:not(:last-child)::after{
+      content:"";
+      position:absolute;
+      top:25%;
+      right:0;
+      width:1px;
+      height:50%;
+      background:#2e4862;
+    }
+
+    .overview-number{
+      display:block;
+      margin-bottom:9px;
+      font-family:'Montserrat',sans-serif;
+      font-size:clamp(2rem,4vw,3rem);
+      font-weight:500;
+      line-height:1;
+      color:var(--navy);
+    }
+
+    .overview-label{
+      display:block;
+      font-size:11px;
+      font-weight:700;
+      letter-spacing:.11em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+
+
+    /* =========================================================
+       ICON SYSTEM
+       ========================================================= */
+
+    .staff-icon{
+      width:24px;
+      height:24px;
+      display:block;
+      fill:none;
+      stroke:currentColor;
+      stroke-width:1.6;
+      stroke-linecap:round;
+      stroke-linejoin:round;
+    }
+
+    .icon-frame{
+      width:54px;
+      height:54px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid rgba(216,181,106,.55);
+      color:var(--gold);
+      flex-shrink:0;
+    }
+
+
+    /* =========================================================
+       LEADERSHIP
+       ========================================================= */
+
+    .leadership-feature{
+      display:grid;
+      grid-template-columns:minmax(360px,.95fr) minmax(350px,1.05fr);
+      background:#ffffff;
+      border:1px solid var(--line);
+      overflow:hidden;
+    }
+
+
+    /* =========================================================
+       LEADER PHOTO
+       ========================================================= */
+
+    .leader-photo{
+      position:relative;
+      background:var(--navy-dark);
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-start;
+    }
+
+    .leader-photo img{
+      width:100%;
+      height:auto;
+      aspect-ratio:16 / 9;
+      object-fit:contain;
+      object-position:center;
+      display:block;
+      background:var(--navy-dark);
+    }
+
+    .leader-photo::after{
+      content:"";
+      width:48px;
+      height:2px;
+      background:var(--gold);
+      margin:18px 0 0 28px;
+    }
+
+
+    /* =========================================================
+       PHOTO CAPTION
+       ========================================================= */
+
+    .leader-photo-caption{
+      padding:12px 28px 24px;
+      background:#ffffff;
+    }
+
+    .leader-photo-caption p{
+      margin:0;
+      font-family:'Montserrat',sans-serif;
+      font-size:11px;
+      font-weight:600;
+      line-height:1.7;
+      letter-spacing:.02em;
+      color:var(--muted);
+    }
+
+    .leader-photo-caption strong{
+      color:var(--navy);
+      font-weight:700;
+    }
+
+    .leader-photo-caption span{
+      color:var(--burgundy);
+    }
+
+
+    /* =========================================================
+       LEADER CONTENT
+       ========================================================= */
+
+    .leader-content{
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding:clamp(35px,5vw,70px);
+    }
+
+    .leader-kicker{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin-bottom:22px;
+      color:var(--burgundy);
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+    }
+
+    .leader-kicker::before{
+      content:"";
+      width:32px;
+      height:1px;
+      background:var(--gold);
+    }
+
+    .leader-content h3{
+      margin:0;
+      color:var(--navy);
+      font-size:clamp(1.7rem,3vw,2.35rem);
+      font-weight:500;
+      line-height:1.2;
+    }
+
+    .leader-role{
+      display:block;
+      margin-top:9px;
+      color:var(--burgundy);
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+    }
+
+    .leader-content p{
+      margin:26px 0 0;
+      max-width:580px;
+      color:var(--muted);
+      font-size:.94rem;
+      line-height:1.85;
+    }
+
+    .leader-line{
+      width:70px;
+      height:2px;
+      margin-top:30px;
+      background:var(--gold);
+    }
+
+
+    /* =========================================================
+       FOUNDING LEGACY
+       ========================================================= */
+
+    .legacy-block{
+      display:grid;
+      grid-template-columns:130px 1fr;
+      gap:35px;
+      margin-top:28px;
+      padding:38px;
+      background:var(--navy);
+      color:#ffffff;
+    }
+
+    .legacy-year{
+      font-size:clamp(2rem,4vw,3rem);
+      font-weight:500;
+      color:var(--gold);
+      line-height:1;
+    }
+
+    .legacy-content h3{
+      margin:0;
+      font-size:1.35rem;
+      font-weight:500;
+    }
+
+    .legacy-content .legacy-role{
+      display:block;
+      margin-top:7px;
+      color:var(--gold-light);
+      font-size:11px;
+      font-weight:700;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+    }
+
+    .legacy-content p{
+      margin:17px 0 0;
+      max-width:700px;
+      color:rgba(255,255,255,.72);
+      font-size:.88rem;
+      line-height:1.75;
+    }
+
+
+    /* =========================================================
+       ADMINISTRATIVE ROLES
+       ========================================================= */
+
+    .role-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:20px;
+    }
+
+    .role-card{
+      display:flex;
+      align-items:flex-start;
+      gap:20px;
+      padding:30px;
+      background:#ffffff;
+      border:1px solid var(--line);
+      transition:
+        transform .25s ease,
+        border-color .25s ease,
+        box-shadow .25s ease;
+    }
+
+    .role-card:hover{
+      transform:translateY(-4px);
+      border-color:rgba(216,181,106,.75);
+      box-shadow:0 18px 40px rgba(13,41,73,.08);
+    }
+
+    .role-card .icon-frame{
+      color:var(--navy);
+      border-color:#d7dde2;
+    }
+
+    .role-card h3{
+      margin:0;
+      color:var(--navy);
+      font-size:1.02rem;
+      font-weight:600;
+    }
+
+    .role-card p{
+      margin:9px 0 0;
+      color:var(--muted);
+      font-size:.84rem;
+      line-height:1.65;
+    }
+
+
+    /* =========================================================
+       MESSAGE FROM HEADMISTRESS
+       ========================================================= */
+
+    .headmistress-message{
+      position:relative;
+      max-width:930px;
+      margin:0 auto;
+      padding:clamp(45px,7vw,80px);
+      background:var(--navy-dark);
+      overflow:hidden;
+      text-align:center;
+    }
+
+    .headmistress-message::before,
+    .headmistress-message::after{
+      content:"";
+      position:absolute;
+      border:1px solid rgba(216,181,106,.13);
+      border-radius:50%;
+    }
+
+    .headmistress-message::before{
+      width:370px;
+      height:370px;
+      top:-220px;
+      right:-130px;
+    }
+
+    .headmistress-message::after{
+      width:270px;
+      height:270px;
+      bottom:-180px;
+      left:-100px;
+    }
+
+    .quote-mark{
+      position:relative;
+      z-index:2;
+      font-size:62px;
+      line-height:.7;
+      font-weight:500;
+      color:var(--gold);
+    }
+
+    .headmistress-message blockquote{
+      position:relative;
+      z-index:2;
+      max-width:760px;
+      margin:25px auto 0;
+      font-family:'Montserrat',sans-serif;
+      font-size:clamp(1.1rem,2vw,1.5rem);
+      font-weight:400;
+      line-height:1.8;
+      color:#ffffff;
+    }
+
+    .message-signoff{
+      position:relative;
+      z-index:2;
+      margin-top:30px;
+      color:var(--gold-light);
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:.09em;
+      text-transform:uppercase;
+    }
+
+
+    /* =========================================================
+       ACADEMIC DEPARTMENTS
+       ========================================================= */
+
+    .department-list{
+      border-top:1px solid #2e4862;
+    }
+
+    .department-item{
+      display:grid;
+      grid-template-columns:90px 90px 1fr;
+      align-items:center;
+      gap:25px;
+      padding:34px 10px;
+      border-bottom:1px solid #2e4862;
+      transition:padding .25s ease;
+    }
+
+    .department-item:hover{
+      padding-left:22px;
+      padding-right:22px;
+    }
+
+    .department-number{
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:.1em;
+      color:var(--gold);
+    }
+
+    .department-icon{
+      width:56px;
+      height:56px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--navy);
+      border:1px solid #d9dee3;
+    }
+
+    .department-icon .staff-icon{
+      width:27px;
+      height:27px;
+    }
+
+    .department-content h3{
+      margin:0;
+      color:var(--navy);
+      font-size:1.25rem;
+      font-weight:500;
+    }
+
+    .department-content p{
+      margin:8px 0 0;
+      color:var(--muted);
+      font-size:.86rem;
+      line-height:1.6;
+    }
+
+
+    /* =========================================================
+       PROFESSIONAL DEVELOPMENT
+       ========================================================= */
+
+    .development-list{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      border-top:1px solid rgba(255,255,255,.16);
+      border-left:1px solid rgba(255,255,255,.16);
+    }
+
+    .development-item{
+      display:grid;
+      grid-template-columns:55px 1fr;
+      gap:20px;
+      padding:38px;
+      border-right:1px solid rgba(255,255,255,.16);
+      border-bottom:1px solid rgba(255,255,255,.16);
+    }
+
+    .development-number{
+      color:var(--gold);
+      font-size:12px;
+      font-weight:700;
+      letter-spacing:.08em;
+    }
+
+    .development-item h3{
+      margin:0;
+      color:#ffffff;
+      font-size:1.02rem;
+      font-weight:600;
+    }
+
+    .development-item p{
+      margin:10px 0 0;
+      color:rgba(255,255,255,.65);
+      font-size:.84rem;
+      line-height:1.7;
+    }
+
+
+    /* =========================================================
+       COMMITMENT
+       ========================================================= */
+
+    .commitment{
+      max-width:850px;
+      margin:0 auto;
+      text-align:center;
+    }
+
+    .commitment-icon{
+      width:58px;
+      height:58px;
+      margin:0 auto 25px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:1px solid var(--gold);
+      color:var(--burgundy);
+    }
+
+    .commitment h2{
+      margin:0;
+      color:var(--navy);
+      font-size:clamp(1.7rem,3vw,2.2rem);
+      font-weight:500;
+    }
+
+    .commitment p{
+      max-width:700px;
+      margin:20px auto 0;
+      color:var(--muted);
+      font-size:.95rem;
+      line-height:1.8;
+    }
+
+
+    /* =========================================================
+       CLOSING
+       ========================================================= */
+
+    .staff-closing{
+      position:relative;
+      overflow:hidden;
+      margin-bottom:0;
+      padding:clamp(85px,10vw,125px) 30px;
+      background:var(--navy-dark);
+      color:#ffffff;
+      text-align:center;
+    }
+
+    .staff-closing::before,
+    .staff-closing::after{
+      content:"";
+      position:absolute;
+      border:1px solid rgba(216,181,106,.12);
+      border-radius:50%;
+      pointer-events:none;
+    }
+
+    .staff-closing::before{
+      width:600px;
+      height:600px;
+      left:-310px;
+      top:-250px;
+    }
+
+    .staff-closing::after{
+      width:480px;
+      height:480px;
+      right:-240px;
+      bottom:-280px;
+    }
+
+    .closing-inner{
+      position:relative;
+      z-index:2;
+      max-width:850px;
+      margin:0 auto;
+    }
+
+    .closing-eyebrow{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:14px;
+      margin-bottom:25px;
+
+      color:#8C1520;
+      font-size:13px;
+      font-weight:700;
+      line-height:1.2;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+    }
+
+    .closing-eyebrow::before,
+    .closing-eyebrow::after{
+      content:"";
+      width:42px;
+      height:1px;
+      background:var(--gold);
+    }
+
+    .staff-closing blockquote{
+      margin:0;
+      font-family:'Montserrat',sans-serif;
+      font-size:clamp(1.15rem,2.2vw,1.55rem);
+      font-weight:400;
+      line-height:1.8;
+      color:#ffffff;
+    }
+
+    .staff-closing .signoff{
+      margin:30px 0 0;
+      color:var(--gold);
+      font-size:.85rem;
+      font-weight:600;
+      letter-spacing:.05em;
+    }
+
+    .staff-closing .signoff span{
+      display:block;
+      margin-top:7px;
+      color:rgba(255,255,255,.55);
+      font-size:.75rem;
+      font-weight:400;
+      letter-spacing:.02em;
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+       ========================================================= */
+
+    @media(max-width:900px){
+
+      .overview-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .overview-stat:nth-child(2)::after{
+        display:none;
+      }
+
+      .overview-stat:nth-child(-n+2){
+        border-bottom:1px solid var(--line);
+      }
+
+      .leadership-feature{
+        grid-template-columns:1fr;
+      }
+
+      .leader-photo img{
+        aspect-ratio:16 / 9;
+      }
+
+      .department-item{
+        grid-template-columns:65px 70px 1fr;
+      }
+
+    }
+
+
+    @media(max-width:700px){
+
+      .staff-section{
+        padding-left:20px;
+        padding-right:20px;
+      }
+
+      .staff-hero .container{
+        padding:0 24px;
+      }
+
+    
+
+      .overview-grid{
+        grid-template-columns:1fr 1fr;
+      }
+
+      .overview-stat{
+        padding:28px 12px;
+      }
+
+      .role-grid{
+        grid-template-columns:1fr;
+      }
+
+      .legacy-block{
+        grid-template-columns:1fr;
+        gap:15px;
+        padding:30px;
+      }
+
+      .development-list{
+        grid-template-columns:1fr;
+      }
+
+      .development-item{
+        padding:30px 25px;
+      }
+
+      .department-item{
+        grid-template-columns:45px 58px 1fr;
+        gap:15px;
+        padding:28px 5px;
+      }
+
+      .department-icon{
+        width:50px;
+        height:50px;
+      }
+
+      .department-content h3{
+        font-size:1.05rem;
+      }
+
+    }
+
+
+    @media(max-width:480px){
+
+      .section-eyebrow::before,
+      .section-eyebrow::after,
+      .closing-eyebrow::before,
+      .closing-eyebrow::after{
+        width:25px;
+      }
+
+      .overview-grid{
+        grid-template-columns:1fr;
+      }
+
+      .overview-stat{
+        border-bottom:1px solid var(--line);
+      }
+
+      .overview-stat:last-child{
+        border-bottom:0;
+      }
+
+      .overview-stat::after{
+        display:none !important;
+      }
+
+      .leader-photo img{
+        aspect-ratio:16 / 9;
+      }
+
+      .leader-photo-caption{
+        padding:10px 20px 22px;
+      }
+
+      .leader-photo-caption p{
+        font-size:10px;
+      }
+
+      .leader-content{
+        padding:35px 25px;
+      }
+
+      .role-card{
+        padding:25px 20px;
+      }
+
+      .department-item{
+        grid-template-columns:35px 52px 1fr;
+        gap:12px;
+      }
+
+      .department-number{
+        font-size:10px;
+      }
+
+      .department-icon{
+        width:48px;
+        height:48px;
+      }
+
+      .department-icon .staff-icon{
+        width:23px;
+        height:23px;
+      }
+
+      .department-content p{
+        font-size:.78rem;
+      }
+
+      .headmistress-message{
+        padding:45px 25px;
+      }
+
+    }
+
+
+
+
+    /* =========================================================
+   OUR EDUCATORS
+   ========================================================= */
+
+.educators-section{
+  background:#ffffff;
+}
+
+.educators-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:22px;
+}
+
+
+/* =========================================================
+   TEACHER CARD
+   ========================================================= */
+
+.teacher-card{
+  background:#ffffff;
+  border:1px solid var(--line);
+  overflow:hidden;
+
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease,
+    border-color .3s ease;
+    border-radius:15px;
+}
+
+.teacher-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(216,181,106,.7);
+  box-shadow:0 16px 35px rgba(13,41,73,.09);
+
+}
+
+
+/* =========================================================
+   PHOTO
+   ========================================================= */
+
+.teacher-photo{
+  width:100%;
+  aspect-ratio:4 / 3;
+  overflow:hidden;
+  background:var(--navy-dark);
+}
+
+.teacher-photo img{
+  width:100%;
+  height:100%;
+  display:block;
+
+  object-fit:cover;
+  object-position:center;
+
+  transition:transform .5s ease;
+}
+
+.teacher-card:hover .teacher-photo img{
+  transform:scale(1.04);
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.teacher-content{
+  padding:24px 24px 22px;
+}
+
+
+/* =========================================================
+   SUBJECT
+   ========================================================= */
+
+.teacher-subject{
+  margin:0 0 7px;
+
+  color:var(--burgundy);
+
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+}
+
+
+/* =========================================================
+   NAME
+   ========================================================= */
+
+.teacher-name{
+  margin:0;
+
+  color:var(--navy);
+
+  font-size:1.25rem;
+  font-weight:600;
+  line-height:1.25;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.teacher-description{
+  margin:15px 0 0;
+
+  color:var(--muted);
+
+  font-size:.78rem;
+  line-height:1.7;
+}
+
+
+/* =========================================================
+   LANGUAGE BUTTON
+   ========================================================= */
+
+.teacher-language-toggle{
+  display:inline-block;
+
+  margin-top:15px;
+  padding:0;
+
+  border:0;
+  background:none;
+
+  color:var(--burgundy);
+
+  font-family:'Montserrat',sans-serif;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.12em;
+
+  cursor:pointer;
+
+  transition:color .25s ease;
+}
+
+.teacher-language-toggle:hover{
+  color:var(--navy);
+}
+
+.teacher-language-toggle::after{
+  content:"";
+
+  display:block;
+
+  width:100%;
+  height:1px;
+
+  margin-top:4px;
+
+  background:var(--gold);
+}
+
+
+/* =========================================================
+   ARABIC
+   ========================================================= */
+
+.teacher-description[dir="rtl"]{
+  direction:rtl;
+  text-align:right;
+
+  font-family:Arial, "Noto Sans Arabic", sans-serif;
+  line-height:1.9;
+  font-size:1.05em;
+  letter-spacing:0.03em;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media(max-width:950px){
+
+  .educators-grid{
+    grid-template-columns:repeat(2, 1fr);
+  }
+
+
+
+
+ /* =========================================================
+   MISS DAREEN — PORTRAIT IMAGE
+   ========================================================= */
+
+.teacher-photo img.teacher-portrait{
+  width:100%;
+  height:100%;
+
+  object-fit:contain;
+  object-position:center;
+
+  display:block;
+  margin:auto;
+
+  background:#eef1f4;
+}
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media(max-width:600px){
+
+  .educators-grid{
+    grid-template-columns:1fr;
+  }
+
+  .teacher-content{
+    padding:22px 20px 20px;
+  }
+
+}
+
+
+/* =========================================================
+   MISS DAREEN — PORTRAIT PHOTO
+   ========================================================= */
+
+.teacher-photo img.teacher-portrait{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+
+  transform:scale(1.18);
+  transition:transform .5s ease;
+}
+
+/* Slightly stronger zoom when hovering */
+.teacher-card:hover .teacher-photo img.teacher-portrait{
+  transform:scale(1.23);
+}
+
+
+/* ---------- Footer Bottom updated  ---------- */
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.08);
+  margin-top:2.5rem;
+  padding:1.2rem 0 1.4rem;
+  text-align:center;
+}
+
+.footer-credit{
+  margin:0 0 0.45rem;
+  font-size:0.72rem;
+  color:#B9C2B4;
+  letter-spacing:0.03em;
+  font-family:'Montserrat',sans-serif;
+}
+
+.footer-credit span{
+  color:#DFBA73;
+  font-weight:500;
+}
+
+.footer-copyright{
+  margin:0;
+  font-size:0.68rem;
+  color:#8A9E91;
+  letter-spacing:0.03em;
+}
+
+  </style>
+</head>
+
+
+<body>
+
+  <!-- =========================================================
+       HEADER
+       ========================================================= -->
+
+  <header class="site-header">
+
+    <div class="nav-inner">
+
+      <a class="brand" href="index.html">
+        <img src="./assets/MAOSS-logo-circle.png" alt="MAOSS Aley crest">
+      </a>
+
+      <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academic.html">Academics</a>
+        <a href="admission.html">Admissions</a>
+        <a href="steam.html">STEAM Lab</a>
+        <a href="students.html">School Life</a>
+        <a href="news.html">News &amp; Events</a>
+        <a href="staff.html" class="active">Staff</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navPanel"
+        aria-label="Open menu">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+
+    </div>
+
+  </header>
+
+<main>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <div class="nav-panel" id="navPanel" aria-hidden="true">
+
+    <nav>
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academic.html">Academics</a>
+      <a href="admission.html">Admissions</a>
+      <a href="steam.html">STEAM Lab</a>
+      <a href="students.html">School Life</a>
+      <a href="news.html">News &amp; Events</a>
+      <a href="staff.html" class="active">Staff</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+  </div>
+
+
+  <!-- =========================================================
+       HERO
+       ========================================================= 
+
+  <section class="staff-hero">
+
+    <div class="staff-hero-media">
+
+      <img
+        src="./assets/staff.jpg"
+        alt="Maroun Abboud Public High School staff">
+
+    </div>
+
+    <div class="hero-inner">
+
+      <div class="container">
+
+
+        <h1>
+          The people behind
+          the MAOSS experience.
+        </h1>
+
+        <p class="hero-lede">
+          Meet the educators and school professionals whose knowledge,
+          dedication, and collaboration shape the learning experience
+          of every student at Maroun Abboud Public High School.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section> -->
+
+   <section class="hero">
+    <div class="hero-media">
+  
+    <img
+        src="./assets/staff.jpg"
+        alt="Maroun Abboud Public High School staff">
+    </div>
+    <div class="hero-inner">
+      <div class="container">
+        <h1>The people behind
+          the MAOSS experience.</h1>
+        <p class="hero-lede"> Meet the educators and school professionals whose knowledge,
+          dedication, and collaboration shape the learning experience
+          of every student at Maroun Abboud Public High School.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- =========================================================
+       AT A GLANCE
+       ========================================================= -->
+
+  <section class="staff-section">
+
+    <div class="staff-section-inner">
+
+      <div class="section-head">
+
+        <p class="section-eyebrow">
+          At a Glance
+        </p>
+
+        <h2>
+          Our Team
+        </h2>
+
+        <p>
+          A dedicated community of educators and professionals working
+          together to support academic excellence, personal growth,
+          and a strong school community.
+        </p>
+
+      </div>
+
+
+      <div class="overview-grid">
+
+        <div class="overview-stat">
+          <span class="overview-number">67</span>
+          <span class="overview-label">Staff Members</span>
+        </div>
+
+        <div class="overview-stat">
+          <span class="overview-number">100%</span>
+          <span class="overview-label">Professionally Qualified Educators</span>
+        </div>
+
+        <div class="overview-stat">
+          <span class="overview-number">30+</span>
+          <span class="overview-label">Years Average Experience</span>
+        </div>
+
+        <div class="overview-stat">
+          <span class="overview-number">15+</span>
+          <span class="overview-label">Subjects Taught</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       LEADERSHIP
+       ========================================================= -->
+
+  <section class="staff-section alt-bg">
+
+    <div class="staff-section-inner">
+
+      <div class="section-head">
+
+        <p class="section-eyebrow">
+          Leadership
+        </p>
+
+        <h2>
+          School Leadership
+        </h2>
+
+        <p>
+          Strong schools are guided by people who combine vision,
+          responsibility, and a deep commitment to their students
+          and community.
+        </p>
+
+      </div>
+
+
+      <!-- LEADERSHIP FEATURE -->
+
+      <div class="leadership-feature">
+
+
+        <!-- PHOTO -->
+
+        <div class="leader-photo">
+
+          <img
+            src="./assets/Dr.Sanaa-Sheyaeb.jpeg"
+            alt="Dr. Sanaa Shehayeb with Dr. Khaled Fayed"
+          >
+
+          <!-- Small professional caption -->
+
+          <div class="leader-photo-caption">
+
+            <p>
+              <strong>Dr. Sanaa Shehayeb</strong>
+              <span>· Headmistress</span>
+              <br>
+              with <strong>Dr. Khaled Fayed</strong>
+              <span>· Director of Secondary Education</span>
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- TEXT -->
+
+        <div class="leader-content">
+
+          <div class="leader-kicker">
+            School Leadership
+          </div>
+
+          <h3>
+            Dr. Sanaa Shehayeb
+          </h3>
+
+          <span class="leader-role">
+            Headmistress
+          </span>
+
+          <p>
+            Dr. Shehayeb leads MAOSS with a vision centered on academic
+            excellence, character development, and meaningful partnership
+            with the school community. Her leadership reflects the school's
+            commitment to creating an environment where students can grow
+            in knowledge, confidence, and purpose.
+          </p>
+
+          <div class="leader-line"></div>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOUNDING LEGACY -->
+
+      <div class="legacy-block">
+
+        <div class="legacy-year">
+          1969
+        </div>
+
+        <div class="legacy-content">
+
+          <h3>
+            Mr. Khaled Abd El Samad
+          </h3>
+
+          <span class="legacy-role">
+            Founding Principal · 1969–1975
+          </span>
+
+          <p>
+            Mr. Khaled Abd El Samad helped establish the school's early
+            foundation and identity, contributing to its development as
+            a secondary institution with a strong tradition in French
+            and English education.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       ADMINISTRATIVE TEAM
+       ========================================================= -->
+
+  <section class="staff-section">
+
+    <div class="staff-section-inner">
+
+      <div class="section-head">
+
+        <p class="section-eyebrow">
+          Administration
+        </p>
+
+        <h2>
+          Supporting Leadership
+        </h2>
+
+        <p>
+          Behind the school's daily work is a team responsible for
+          academic coordination, student affairs, and the smooth
+          operation of school life.
+        </p>
+
+      </div>
+
+
+      <div class="role-grid">
+
+
+        <!-- Academic Administration -->
+
+        <div class="role-card">
+
+          <div class="icon-frame">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <path d="M4 5h16v14H4z"></path>
+              <path d="M8 9h8"></path>
+              <path d="M8 13h5"></path>
+              <path d="M8 17h8"></path>
+            </svg>
+
+          </div>
+
+          <div>
+
+            <h3>
+              Academic Administration
+            </h3>
+
+            <p>
+              Curriculum coordination, examination organization,
+              academic planning, and support for teaching and learning.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Student Affairs -->
+
+        <div class="role-card">
+
+          <div class="icon-frame">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="3"></circle>
+              <path d="M6 20c.7-3.4 2.7-5 6-5s5.3 1.6 6 5"></path>
+              <path d="M4 11h3"></path>
+              <path d="M17 11h3"></path>
+            </svg>
+
+          </div>
+
+          <div>
+
+            <h3>
+              Student Affairs
+            </h3>
+
+            <p>
+              Supporting students through guidance, discipline,
+              extracurricular coordination, and school-life initiatives.
+            </p>
+
+          </div>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+     OUR EDUCATORS
+     =================================================================================== -->
+
+<section class="staff-section educators-section">
+
+  <div class="staff-section-inner">
+
+    <div class="section-head">
+
+      <p class="section-eyebrow">
+        Our Educators
+      </p>
+
+      <h2>
+        Meet the people who make learning matter.
+      </h2>
+
+      <p>
+        Our teachers bring knowledge, experience, curiosity, and
+        dedication into the classroom, helping students discover
+        their strengths and grow with confidence.
+      </p>
+
+    </div>
+
+
+    <!-- =====================================================
+         TEACHERS GRID
+         ===================================================== -->
+
+    <div class="educators-grid">
+
+
+
+
+      
+
+
+      <!-- ===================================================
+           GEOGRAPHY TEACHER
+           Arabic version available
+           =================================================== -->
+
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+
+          <img
+            src="./assets/teachers/MissLayal-geo.png"
+            alt="Geography teacher at Maroun Abboud Public High School"
+          >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+            Geography
+          </p>
+
+          <h3 class="teacher-name">
+            Layal Maallawi
+          </h3>
+
+         <p
+  class="teacher-description"
+  data-english="I believe that education moves learners from being recipients of knowledge to becoming discoverers, researchers, and innovators. I am a Geography teacher with 15 years of experience, currently teaching at Maroun Abboud Public High School – Aley and Abadiyeh Public High School, and hold a Master’s degree in Geography from the Lebanese University. My professional development includes a Diploma in Total Quality Management, specialized training in surveying at the Meteorological Department of the Directorate General of Civil Aviation, as well as training in Google Earth Engine, data analysis, and artificial intelligence in education. I integrate GIS, programming, artificial intelligence, and data analysis within STEAM to develop critical thinking, creativity, and problem-solving skills. I received the STEAM Teacher of the Year Award in 2019 and the STEAM Excellence Award in 2025, which gave me the opportunity to participate in BETT London 2026. I have also supervised projects that earned medals at the Science Fair. I believe in continuous learning and in the power of geography to help students understand the world and create meaningful impact."
+
+  data-arabic="أؤمن بأن التعليم الحقيقي يبدأ عندما ينتقل المتعلم من موقع المتلقي للمعرفة إلى موقع المكتشف والباحث وصانع المعرفة والمبتكر. ومن هذا الإيمان، أمارس التعليم منذ أكثر من 15 عامًا، وأسعى إلى تقديم الجغرافيا بوصفها مجالًا حيًا لفهم العالم وتحليل تحوّلاته، وليس مجرد مجموعة من الخرائط والمعلومات. أدرّس حاليًا في ثانوية مارون عبود الرسمية – عاليه وثانوية العبادية الرسمية، وأحمل درجة الماجستير في الجغرافيا من الجامعة اللبنانية – كلية الآداب والعلوم الإنسانية. وقد دعمت مسيرتي الأكاديمية والتربوية بمجموعة من الشهادات والتدريبات المتخصصة، من بينها دبلوم في إدارة الجودة الشاملة، وتدريب متخصص في الاستطلاع في مصلحة الأرصاد الجوية بالمديرية العامة للطيران المدني، وتدريب في Google Earth Engine في برلين، إلى جانب التدريب في تحليل البيانات باستخدام SPSS والذكاء الاصطناعي في التعليم من خلال برنامج AI for Educators. في ممارستي التعليمية، أدمج نظم المعلومات الجغرافية (GIS)، والبرمجة، والذكاء الاصطناعي، وتحليل البيانات والأدوات الرقمية مع منهجيات STEAM، بهدف تحويل المفاهيم الجغرافية إلى تجارب تعلم قائمة على البحث والاستقصاء والتجريب وحل المشكلات. وأحرص على أن يكون المتعلم شريكًا في بناء المعرفة، قادرًا على طرح الأسئلة، وتحليل البيانات، وتوظيف التكنولوجيا، وتحويل الأفكار إلى مشاريع وحلول ذات معنى. وقد تُوّج هذا التوجه بعدد من الإنجازات التربوية والعلمية، من أبرزها الحصول على جائزة STEAM Teacher of the Year على مستوى الشرق الأوسط وشمال أفريقيا عام 2019، ثم STEAM Excellence Award عام 2025، التي أتاحت لي المشاركة في BETT London 2026، أحد أبرز المؤتمرات العالمية في مجال تكنولوجيا التعليم. كما شاركت كأستاذة مشرفة في مباراة العلوم، وحققت المشاريع التي أشرفت عليها ميداليات ذهبية وفضية وبرونزية خلال عامي 2023–2024 و2024–2025. كما أشارك باستمرار في المؤتمرات والفعاليات والمبادرات التربوية في عدد من الجامعات والمؤسسات التعليمية، انطلاقًا من إيماني بأن التعلم المستمر والتطوير المهني ليسا خيارًا، بل أساسًا لممارسة تعليمية قادرة على مواكبة حاجات المستقبل. أؤمن بأن الجغرافيا تمنح المتعلم أدوات لفهم المكان والإنسان والعلاقات التي تشكل عالمنا. لذلك أطمح إلى أن يكون كل درس مساحة للاكتشاف، وكل مشروع فرصة للإبداع، وكل متعلم قادرًا على تحويل المعرفة إلى فكرة، والفكرة إلى أثر."
+
+>
+  I believe that education moves learners from being recipients of knowledge to becoming discoverers, researchers, and innovators. I am a Geography teacher with 15 years of experience, currently teaching at Maroun Abboud Public High School – Aley and Abadiyeh Public High School, and hold a Master’s degree in Geography from the Lebanese University. My professional development includes a Diploma in Total Quality Management, specialized training in surveying at the Meteorological Department of the Directorate General of Civil Aviation, as well as training in Google Earth Engine, data analysis, and artificial intelligence in education. I integrate GIS, programming, artificial intelligence, and data analysis within STEAM to develop critical thinking, creativity, and problem-solving skills. I received the STEAM Teacher of the Year Award in 2019 and the STEAM Excellence Award in 2025, which gave me the opportunity to participate in BETT London 2026. I have also supervised projects that earned medals at the Science Fair. I believe in continuous learning and in the power of geography to help students understand the world and create meaningful impact.
+</p>
+
+
+          <!-- Arabic button ONLY for teachers who provided Arabic -->
+
+          <button
+            class="teacher-language-toggle"
+            type="button"
+            aria-label="Show Arabic description"
+          >
+            العربية
+          </button>
+
+        </div>
+
+      </article>
+
+
+
+      <!-- ===================================================
+           CHEMISTRY TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+
+          <img
+            src="./assets/teachers/MissSanaa-Chem.jpeg"
+            alt="Chemistry teacher at Maroun Abboud Public High School-Sanaa Shehayeb"
+          >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+            Chemistry
+          </p>
+
+          <h3 class="teacher-name">
+            Sanaa Shehayeb
+          </h3>
+
+          <p class="teacher-description">
+
+           Associate Professor in Chemistry at the Lebanese University, Faculty of Sciences, with more than 10 years of experience in chemistry education and research. She teaches undergraduate and graduate courses and contributes to academic supervision and laboratory training. She also works as part-time Chemistry Teacher at MAOS High School. Her professional background combines university teaching, scientific research, international collaborations, and peer-reviewed publications, with expertise in analytical chemistry, materials science, and nanotechnology. She is proficient in English and French and is committed to making chemistry accessible and engaging for students while supporting their scientific curiosity, critical thinking, and academic development.
+
+          </p>
+
+        </div>
+
+      </article>
+
+
+       <!-- ===================================================
+           English TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+
+          <img
+            src="./assets/teachers/MissSumer-Eng.jpeg"
+            alt="English teacher at Maroun Abboud Public High School-Sumer Malaeb"
+          >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+            English
+          </p>
+
+          <h3 class="teacher-name">
+             Sumer Malaeb
+          </h3>
+
+          <p class="teacher-description">
+A dedicated educator with over 25 years in public high schools and 20+ years at the Lebanese University’s Language Bureau, Sumer Malaeb holds a Diploma of Higher Studies in English Language and Literature. Certified with top band scores on the Cambridge Teaching Knowledge Test (TKT) and committed to ongoing professional workshops, she serves as the English Department Coordinator at Maroun Abboud High School in Aley. Additionally, her background includes prior experience as a Senior Translator at Sleem Translation, along with her work as a co-translator and editor at Iman Malaeb’s Translation office.
+          </p>
+
+        </div>
+
+      </article>
+
+ 
+
+      <!-- ===================================================
+           Economics TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+           
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+                                                <!-- Here i add class since the photo is vertically so i should to fix it to seem like others-->
+          <img                                
+    class="teacher-portrait"
+    src="./assets/teachers/MissDareen.png" 
+    alt="Economics teacher at Maroun Abboud Public High School-Dareen Abdel Khalek"
+  >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+            Economics
+          </p>
+
+          <h3 class="teacher-name">
+              Dareen Abdel Khalek
+          </h3>
+
+          <p class="teacher-description">
+            An experienced Economics educator with a strong academic background in International Economics, Banking and Finance, Dareen Abdel Khalek holds a Bachelor’s degree in Economic Sciences from Lebanese University. With extensive teaching experience since 2009, and currently teaching at Maroun Abboud Secondary School, Majdel baana Secondary School and Abdallah el Khoury Secondary School - Hammana. She teaches Economics to Grades 10, 11, and 12, presenting complex economic and financial concepts in a clear and accessible way. Her professional background also includes economics journalism, banking training, and teaching French, Arabic, and Technology.
+          </p>
+
+        </div>
+
+      </article>
+
+
+
+            <!-- ===================================================
+           Sociology TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+           
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+                                                <!-- Here i add class since the photo is vertically so i should to fix it to seem like others-->
+          <img                                
+    class="teacher-portrait"
+    src="./assets/teachers/MissDarein-Soc.png" 
+    alt="Sociology teacher at Maroun Abboud Public High School-Darine El mohtare"
+  >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+            Sociology
+          </p>
+
+          <h3 class="teacher-name">
+              Darine El mohtare
+          </h3>
+
+          <p class="teacher-description">
+          Sociology teacher at Hussein Massoud Public High School – Bchamoun, Maroun Abboud Public High School – Aley, and Saint Joseph High School – Shweifat. I avoid rote teaching because, in my opinion, learning is better when students discover the information themselves. I believe that every student has their own way of being creative, and giving students motivation through encouragement, effective communication, and allowing them space to freely express their opinions leads them to success.  
+
+I hold a Master's degree in Family Sociology from the Lebanese University, I am continuing my studies to earn a Master's in School Counseling from the Lebanese University.
+          </p>
+
+        </div>
+
+      </article>
+
+
+                  <!-- ===================================================
+           Geo TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+           
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+                                                <!-- Here i add class since the photo is vertically so i should to fix it to seem like others-->
+          <img                                
+    class="teacher-portrait"
+    src="./assets/teachers/MissSiham-Geo.png" 
+    alt="Geography teacher at Maroun Abboud Public High School"
+  >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+          Geography
+          </p>
+
+          <h3 class="teacher-name">
+          Siham Al Danaf
+          </h3>
+
+          <p class="teacher-description">
+         With more than 15 years of experience, Siham Aldanaf is a dedicated Geography Teacher who has taught across several secondary schools, including Maroun Abboud Public High School in Aley, Abadiyeh Public High School, and Hussein Massoud Public High School in Bchamoun. She holds a Licence in Geography from the Lebanese University and has extensive research experience examining the impact of climate change on the extinction of marine and terrestrial wildlife in Lebanon. Her approach goes beyond presenting geography as a theoretical subject, instead introducing it as a practical and scientific field that helps students understand the world around them. Through topics such as atmospheric pressure, geology, time and temperature, latitude and longitude, and the Earth’s internal structure and layers, she encourages students to explore how and why natural phenomena occur. She places particular emphasis on developing students’ critical thinking and scientific reasoning, while helping them connect theoretical concepts with real-world observations.
+          </p>
+
+        </div>
+
+      </article>
+      
+
+
+                        <!-- ===================================================
+           Bio TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+           
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+                                                <!-- Here i add class since the photo is vertically so i should to fix it to seem like others-->
+          <img                                
+    class="teacher-portrait"
+    src="./assets/teachers/MissEman-Bio.png" 
+    alt="Geography teacher at Maroun Abboud Public High School"
+  >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+          Biology
+          </p>
+
+          <h3 class="teacher-name">
+          Eman Shaaban
+          </h3>
+
+          <p class="teacher-description">
+          my name is Eman Shaaban, and I am an educator, university instructor, researcher, biology teacher, and coordinator with a strong passion for teaching and science education.
+I earned my PhD in Science Education from the Lebanese University in 2014. I currently teach at both the Lebanese University and Lebanese International University (LIU). In addition to my university teaching, I work as a Biology Teacher and Coordinator at Maroun Aboud Official Secondary School.
+Teaching has always been at the heart of my professional journey. I am committed to creating meaningful learning experiences, supporting students, and continuously developing my teaching practices. I strongly believe in lifelong learning and make it a priority to stay updated with current educational approaches, research, and developments in science education.
+I am also actively involved in research and have published more than 20 articles as an author and co-author. My academic and professional work reflects my commitment to teaching excellence, educational development, research, and continuous professional growth.
+          </p>
+
+        </div>
+
+      </article>
+
+
+
+       <!-- ===================================================
+           TEACHER 03 — ARABIC
+           Arabic default → English toggle
+           =================================================== -->
+
+      <article class="teacher-card arabic-active">
+
+        <div class="teacher-photo">
+
+          <img
+            src="./assets/teachers/MissSet-el-kell-arabic.png"
+            alt="Arabic teacher at Maroun Abboud Public High School"
+          >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+            Arabic
+          </p>
+
+          <h3 class="teacher-name">
+            ستّ الكلّ رياض ضوّ
+          </h3>
+
+          <p
+            class="teacher-description"
+            dir="rtl"
+            lang="ar"
+            data-arabic="أستاذة اللّغة العربيّة وآدابها في ثانويّة مارون عبّود الرّسميّة -عاليه- منذ زهاء ستّة وعشرينَ عامًا، وحاصلة على شهادة الماجستير في الاختصاص من الجامعة اللّبنانيّة. شغلتُ موقع منسّقة المادّة قرابة سبع سنوات، حرصتُ خلالها -وما زلتُ- على متابعة التّلاميذ وتفعيل مشاركتهم في النّشاطات والمسابقات الثّقافية والأدبيّة. وبما أنّني أحمل أمانة لغة الضّاد، فإنّ هدفي المرافق لرسالتي في التّعليم، هو غرس محبّة اللّغة العربيّة في قلوب التّلاميذ ليتقرّبوا منها ويبدعوا فيها، بعد أن باتت تعاني من هجر أبنائها لها. لذلك أحاول جاهدة تحويل حصص اللّغة العربيّة إلى حصص تفاعليّة بعيدة عن التّلقين، لتمكين التّلاميذ من إتقان المهارات المطلوبة، عبر تذوّق جماليّات لغتهم وربطها بواقعهم وأفكارهم، حتّى يعبّروا من خلالها عن عالمهم المعاصر."
+            data-english="I have been a teacher of Arabic Language and Literature at Maroun Abboud Official Secondary School – Aley for nearly twenty-six years, and I hold a Master’s degree in the field from the Lebanese University. I served as the subject coordinator for nearly seven years, during which I have been committed to following up with students and encouraging their participation in cultural and literary activities and competitions. As I carry the responsibility of the Arabic language, my goal as part of my teaching mission is to instill a love of the Arabic language in students’ hearts, so that they grow closer to it and excel in it, especially as it has increasingly suffered from being neglected by its own speakers. Therefore, I strive to make Arabic lessons interactive rather than based on rote learning, enabling students to master the required skills through appreciating the beauty of their language and connecting it to their reality and ideas, so that they can express their contemporary world through it."
+          >
+            أستاذة اللّغة العربيّة وآدابها في ثانويّة مارون عبّود الرّسميّة
+            -عاليه- منذ زهاء ستّة وعشرينَ عامًا، وحاصلة على شهادة الماجستير
+            في الاختصاص من الجامعة اللّبنانيّة. شغلتُ موقع منسّقة المادّة
+            قرابة سبع سنوات، حرصتُ خلالها -وما زلتُ- على متابعة التّلاميذ
+            وتفعيل مشاركتهم في النّشاطات والمسابقات الثّقافية والأدبيّة.<br>
+
+            وبما أنّني أحمل أمانة لغة الضّاد، فإنّ هدفي المرافق لرسالتي في
+            التّعليم، هو غرس محبّة اللّغة العربيّة في قلوب التّلاميذ
+            ليتقرّبوا منها ويبدعوا فيها، بعد أن باتت تعاني من هجر أبنائها لها.
+
+            لذلك أحاول جاهدة تحويل حصص اللّغة العربيّة إلى حصص تفاعليّة
+            بعيدة عن التّلقين، لتمكين التّلاميذ من إتقان المهارات المطلوبة،
+            عبر تذوّق جماليّات لغتهم وربطها بواقعهم وأفكارهم، حتّى يعبّروا
+            من خلالها عن عالمهم المعاصر.
+          </p>
+
+          <button
+            class="teacher-language-toggle"
+            type="button"
+            aria-label="Show English description"
+          >
+            English
+          </button>
+
+        </div>
+
+      </article>
+
+
+                              <!-- ===================================================
+           Bio and Chem TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+           
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+                                                <!-- Here i add class since the photo is vertically so i should to fix it to seem like others-->
+          <img                                
+    class="teacher-portrait"
+    src="./assets/teachers/Miss_Abeer-Chm.png"
+    alt="Biology and Chemistry teacher at Maroun Abboud Public High School"
+  >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+          Chemistry- Biology
+          </p>
+
+          <h3 class="teacher-name">
+            Abeer Mehtar 
+          </h3>
+
+          <p class="teacher-description">
+         Holding a Master’s degree (Maîtrise) in Biochemistry from the Lebanese University, Faculty of Sciences, Abeer Mehtar is an accomplished Chemistry and Biology Teacher with 16 years of experience in secondary education. She leads advanced science classes at Maroun Abboud Official Secondary School and Hussien Masoud Official Secondary School, where she specializes in curriculum delivery, student mentorship, and national exam preparation. Her professional background combines rigorous academic instruction with the integration of modern educational technology and hands-on laboratory training in chemical and life sciences. Abeer is dedicated to bridging complex biochemical theories with practical application, cultivating critical thinking, and preparing the next generation for future success in STEM fields.
+          </p>
+
+        </div>
+
+      </article>
+
+
+
+
+                          <!-- ===================================================
+           Math TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+           
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+                                                <!-- Here i add class since the photo is vertically so i should to fix it to seem like others-->
+          <img                                
+    class="teacher-portrait"
+    src="./assets/teachers/Miss-Haifa-math.png" 
+    alt="Math teacher at Maroun Abboud Public High School"
+  >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+          Mathematics
+          </p>
+
+          <h3 class="teacher-name">
+          Haifa Alhamra
+          </h3>
+
+          <p class="teacher-description">
+         Education is not the filling of a pail, but the lighting of a fire.<br>
+
+I am a passionate High School Mathematics Teacher at Maroun Abboud & Ebadieh Official High Schools dedicated to inspiring students to develop strong mathematical thinking, problem-solving skills, and confidence in learning. I hold a Diploma in pure Mathematics from the Lebanese University. Throughout my career, I have completed numerous professional development courses in education, classroom coordination and management, modern teaching strategies, and Emotional and Artificial Intelligence in education. I continuously seek to expand my knowledge and adopt innovative approaches that make learning more engaging, meaningful, and effective. I believe that every student has the potential to succeed when given the right guidance and encouragement.
+          </p>
+
+        </div>
+
+      </article>
+
+
+          <!-- ===================================================
+           Math-Physics TEACHER
+           English only — NO Arabic button
+           =================================================== -->
+           
+      <article class="teacher-card">
+
+        <div class="teacher-photo">
+                                              
+          <img                                
+    class="teacher-portrait"
+    src="./assets/teachers/Mr-Mazen-PhysicsMath.png" 
+    alt="Math-Physics teacher at Maroun Abboud Public High School-Mazen Chehayeb"
+  >
+
+        </div>
+
+
+        <div class="teacher-content">
+
+          <p class="teacher-subject">
+          Mathematics-Physics
+          </p>
+
+          <h3 class="teacher-name">
+         Mazen Chehayeb
+          </h3>
+
+          <p class="teacher-description">
+       Software Engineer, educator, and educational entrepreneur with a Master’s degree in Software Engineering from Université Antonine and more than 15 years of experience across technology, education, and management. Founder and Director of Ola’s Education Center in Aley since 2011, with extensive experience in educational leadership and student development. IT Officer at the Ministry of Education and Mathematics and Physics teacher at MAOSS and other private high schools in Aley. Skilled in software development using .NET, Android, HTML, and PHP, with strong communication skills in Arabic, French, and English.
+
+
+          </p>
+
+        </div>
+
+      </article>
+
+
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+  <!-- =========================================================
+       MESSAGE FROM HEADMISTRESS
+       ========================================================= -->
+
+  <section class="staff-section dark-section">
+
+    <div class="staff-section-inner">
+
+      <div class="section-head">
+
+        <p class="section-eyebrow">
+          A Message
+        </p>
+
+        <h2>
+          From Our Headmistress
+        </h2>
+
+      </div>
+
+
+      <div class="headmistress-message">
+
+        <div class="quote-mark">
+          “
+        </div>
+
+        <blockquote>
+          Our staff is the heart of Maroun Abboud Public High School.
+          Every day, our teachers and administrators work together to
+          create an environment where students can grow academically,
+          socially, and personally. I am proud to lead such a committed
+          team, and confident that together we can continue to raise a
+          generation grounded in knowledge, character, and purpose.
+        </blockquote>
+
+        <div class="message-signoff">
+          Dr. Sanaa Shehayeb · Headmistress
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       ACADEMIC DEPARTMENTS
+       ========================================================= -->
+
+  <section class="staff-section">
+
+    <div class="staff-section-inner">
+
+      <div class="section-head">
+
+        <p class="section-eyebrow">
+          Academic Departments
+        </p>
+
+        <h2>
+          Expertise Across Every Field
+        </h2>
+
+        <p>
+          Our academic team brings together educators across the
+          disciplines that shape a complete secondary education.
+        </p>
+
+      </div>
+
+
+      <div class="department-list">
+
+
+        <!-- Science -->
+
+        <div class="department-item">
+
+          <div class="department-number">
+            01
+          </div>
+
+          <div class="department-icon">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <path d="M9 3h6"></path>
+              <path d="M10 3v6l-5 8.5A2 2 0 0 0 6.7 21h10.6a2 2 0 0 0 1.7-3.5L14 9V3"></path>
+              <path d="M8 15h8"></path>
+            </svg>
+
+          </div>
+
+          <div class="department-content">
+
+            <h3>
+              Science
+            </h3>
+
+            <p>
+              Physics · Chemistry · Biology
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Mathematics -->
+
+        <div class="department-item">
+
+          <div class="department-number">
+            02
+          </div>
+
+          <div class="department-icon">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <path d="M4 19L19 4"></path>
+              <path d="M6 5h5"></path>
+              <path d="M8.5 2.5v5"></path>
+              <path d="M15 14l5 5"></path>
+              <path d="M20 14l-5 5"></path>
+            </svg>
+
+          </div>
+
+          <div class="department-content">
+
+            <h3>
+              Mathematics
+            </h3>
+
+            <p>
+              Algebra · Geometry · Trigonometry · Calculus
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Languages -->
+
+        <div class="department-item">
+
+          <div class="department-number">
+            03
+          </div>
+
+          <div class="department-icon">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <path d="M4 5h16v12H4z"></path>
+              <path d="M8 21h8"></path>
+              <path d="M9 9h6"></path>
+              <path d="M12 7v6"></path>
+              <path d="M9.5 11h5"></path>
+            </svg>
+
+          </div>
+
+          <div class="department-content">
+
+            <h3>
+              Languages
+            </h3>
+
+            <p>
+              Arabic · English · French · Italian
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Humanities -->
+
+        <div class="department-item">
+
+          <div class="department-number">
+            04
+          </div>
+
+          <div class="department-icon">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <path d="M4 20h16"></path>
+              <path d="M6 20V9l6-4 6 4v11"></path>
+              <path d="M9 20v-5h6v5"></path>
+              <path d="M4 9h16"></path>
+            </svg>
+
+          </div>
+
+          <div class="department-content">
+
+            <h3>
+              Humanities &amp; Social Studies
+            </h3>
+
+            <p>
+              History · Geography · Sociology · Philosophy
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Technology -->
+
+        <div class="department-item">
+
+          <div class="department-number">
+            05
+          </div>
+
+          <div class="department-icon">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="13" rx="1"></rect>
+              <path d="M8 21h8"></path>
+              <path d="M12 17v4"></path>
+              <path d="M8 9l2 2-2 2"></path>
+              <path d="M12 13h4"></path>
+            </svg>
+
+          </div>
+
+          <div class="department-content">
+
+            <h3>
+              Technology &amp; Computer Science
+            </h3>
+
+            <p>
+              Computer Science · Coding · Digital Skills
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <!-- Arts and PE -->
+
+        <div class="department-item">
+
+          <div class="department-number">
+            06
+          </div>
+
+          <div class="department-icon">
+
+            <svg class="staff-icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="8"></circle>
+              <path d="M9 8.5c1.5-1 4.5-1 6 0"></path>
+              <path d="M8.5 15c1.2 1 5.8 1 7 0"></path>
+              <circle cx="9" cy="11" r=".8"></circle>
+              <circle cx="15" cy="11" r=".8"></circle>
+            </svg>
+
+          </div>
+
+          <div class="department-content">
+
+            <h3>
+              Arts &amp; Physical Education
+            </h3>
+
+            <p>
+              Art · Music · Physical Education · Sports
+            </p>
+
+          </div>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       PROFESSIONAL DEVELOPMENT
+       ========================================================= -->
+
+  <section class="staff-section dark-section">
+
+    <div class="staff-section-inner">
+
+      <div class="section-head">
+
+        <p class="section-eyebrow">
+          Professional Growth
+        </p>
+
+        <h2>
+          Developing Our Educators
+        </h2>
+
+        <p>
+          A strong educational environment depends on educators who
+          continue to learn, collaborate, reflect, and improve.
+        </p>
+
+      </div>
+
+
+      <div class="development-list">
+
+
+        <div class="development-item">
+
+          <div class="development-number">
+            01
+          </div>
+
+          <div>
+
+            <h3>
+              Ongoing Training &amp; Workshops
+            </h3>
+
+            <p>
+              Professional development focused on teaching methodologies,
+              classroom practice, educational technology, and emerging
+              approaches to learning.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="development-item">
+
+          <div class="development-number">
+            02
+          </div>
+
+          <div>
+
+            <h3>
+              Collaborative Planning
+            </h3>
+
+            <p>
+              Teachers work together across departments to exchange ideas,
+              coordinate learning experiences, and strengthen teaching
+              practices.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="development-item">
+
+          <div class="development-number">
+            03
+          </div>
+
+          <div>
+
+            <h3>
+              Professional Evaluation
+            </h3>
+
+            <p>
+              Constructive feedback and reflection help educators identify
+              strengths and opportunities for continued professional growth.
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="development-item">
+
+          <div class="development-number">
+            04
+          </div>
+
+          <div>
+
+            <h3>
+              Recognition &amp; Excellence
+            </h3>
+
+            <p>
+              The school values and recognizes the dedication, creativity,
+              innovation, and commitment of its educators.
+            </p>
+
+          </div>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       OUR COMMITMENT
+       ========================================================= -->
+
+  <section class="staff-section">
+
+    <div class="staff-section-inner">
+
+      <div class="commitment">
+
+        <div class="commitment-icon">
+
+          <svg class="staff-icon" viewBox="0 0 24 24">
+            <path d="M12 3l2.8 5.7L21 9.6l-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3z"></path>
+          </svg>
+
+        </div>
+
+        <p class="section-eyebrow">
+          Our Commitment
+        </p>
+
+        <h2>
+          Education is built on people.
+        </h2>
+
+        <p>
+          Our teachers and school professionals are committed to supporting
+          students academically and personally while creating a positive,
+          respectful, and productive environment in which every student
+          can move forward with confidence.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       CLOSING
+       ========================================================= -->
+
+  <section class="staff-closing">
+
+    <div class="closing-inner">
+
+      <div class="closing-eyebrow">
+        The MAOSS Community
+      </div>
+
+      <blockquote>
+        Behind every successful student is a dedicated teacher.
+        At MAOSS, our staff is united by a shared purpose:
+        to inspire, educate, and empower the next generation.
+      </blockquote>
+
+      <p class="signoff">
+        MAOSS Staff Community
+
+        <span>
+          Maroun Abboud Public High School, Aley
+        </span>
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+
+ <footer class="site-footer">
+    <div class="footer-inner">
+<div class="footer-brand">
+<a class="brand" href="index.html">
+          <img src="./assets/MAOSS-logo-circle.png" alt="MAOSS Aley crest">
+          MAOSS <em>·</em> Aley
+        </a>
+        <p>Maroun Abboud Public High School committed to academic excellence and to raising a generation grounded in knowledge, character, and purpose.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="academic.html">Academics</a>
+          <a href="admission.html">Admissions</a>
+          <a href="students.html">School Life</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>More</h4>
+        <nav>
+          <a href="news.html">News &amp; Events</a>
+          <a href="steam.html">STEAM Lab</a>
+          <a href="staff.html">Staff</a>
+          <a href="services.html">Services</a>
+        </nav>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="https://www.facebook.com/share/18xgTDXxEK/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/marounabboudss?igsh=MWlyanhwbDgzNGJ4Ng==" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+     <div class="footer-bottom">
+  <p class="footer-credit">Designed &amp; Developed by <span>Hoda Nshawy</span></p>
+  <p class="footer-copyright">
+    &copy; 2026 Maroun Abboud Public High School (MAOSS) — Aley, Lebanon. All rights reserved.
+  </p>
+</div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
