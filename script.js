@@ -364,6 +364,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+
 document.addEventListener("DOMContentLoaded", () => {
 
   // =======================================================
@@ -388,45 +389,33 @@ document.addEventListener("DOMContentLoaded", () => {
 
     {
       name: "Public Speaking Club",
-
       image: "./assets/public-speaking-poster.avif",
-
       description:
         "Building confidence, communication, and leadership through the power of speech.",
-
       link: "public-speaking.html"
     },
 
     {
       name: "Student Exchange Club",
-
       image: "./assets/student-exchange-club.jpg",
-
       description:
         "Connecting students through cultural exchange, collaboration, and shared experiences.",
-
       link: "student-exchange.html"
     },
 
     {
       name: "Career Guidance Club",
-
       image: "./assets/career-guidance-poster.avif",
-
       description:
         "Exploring future pathways, discovering interests, and preparing for tomorrow's opportunities.",
-
       link: "career-guidance.html"
     },
 
     {
       name: "Matter Lab",
-
       image: "./assets/mattered-lab-poster.avif",
-
       description:
         "Helping students explore programming through hands-on activities with Sphero robots.",
-
       link: "mattered-lab.html"
     }
 
@@ -437,10 +426,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // 3. SETTINGS
   // =======================================================
 
-  // Movement speed in pixels per second.
-  // Higher number = faster movement.
-
-  const movementSpeed = 65;
+  const AUTO_SPEED = 65;
+  const DRAG_MULTIPLIER = 1;
 
 
   // =======================================================
@@ -459,87 +446,47 @@ document.addEventListener("DOMContentLoaded", () => {
       `Discover ${club.name}`
     );
 
-
-    // Poster container
-
     const poster = document.createElement("div");
-
     poster.className = "universe-card-poster";
-
-
-    // Poster image
 
     const image = document.createElement("img");
 
     image.src = club.image;
     image.alt = `${club.name} poster`;
-
     image.loading = "eager";
     image.decoding = "async";
-
-
-    // Report missing image files
+    image.draggable = false;
 
     image.addEventListener("error", () => {
-
       console.error(
         `MAOSS Carousel: Could not load poster: ${club.image}`
       );
-
     });
-
 
     poster.appendChild(image);
 
-
-    // Card content
-
     const content = document.createElement("div");
-
     content.className = "universe-card-content";
 
-
-    // Club number
-
     const number = document.createElement("span");
-
     number.className = "universe-card-number";
-
     number.textContent =
       `${String(index + 1).padStart(2, "0")} / CLUB`;
 
-
-    // Club title
-
     const title = document.createElement("h3");
-
     title.textContent = club.name;
 
-
-    // Club description
-
     const description = document.createElement("p");
-
     description.textContent = club.description;
 
-
-    // Discover link
-
     const discover = document.createElement("span");
-
     discover.className = "universe-discover";
-
     discover.append("Discover Club ");
 
-
     const arrow = document.createElement("span");
-
     arrow.textContent = "↗";
 
     discover.appendChild(arrow);
-
-
-    // Assemble content
 
     content.append(
       number,
@@ -548,17 +495,9 @@ document.addEventListener("DOMContentLoaded", () => {
       discover
     );
 
-
-    // Assemble card
-
-    card.append(
-      poster,
-      content
-    );
-
+    card.append(poster, content);
 
     return card;
-
   }
 
 
@@ -577,24 +516,36 @@ document.addEventListener("DOMContentLoaded", () => {
       "MAOSS student clubs"
     );
 
-
     clubs.forEach((club, index) => {
-
       group.appendChild(
         createClubCard(club, index)
       );
-
     });
 
-
     return group;
-
   }
 
 
   // =======================================================
-  // 6. BUILD THE SEAMLESS INFINITE TRACK
+  // 6. INFINITE CAROUSEL
   // =======================================================
+
+  let position = 0;
+  let groupWidth = 0;
+
+  function wrapPosition() {
+
+    if (!groupWidth) return;
+
+    position =
+      -(((-position % groupWidth) + groupWidth) % groupWidth);
+  }
+
+  function render() {
+
+    track.style.transform =
+      `translate3d(${position}px, 0, 0)`;
+  }
 
   function buildCarousel() {
 
@@ -602,102 +553,284 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    const previousWidth = groupWidth;
 
-    // Stop the previous animation.
-
-    track.style.animation = "none";
-
-
-    // Clear previous groups.
+    const previousProgress = previousWidth
+      ? Math.abs(position) / previousWidth
+      : 0;
 
     track.replaceChildren();
-
-
-    // Create the first group.
 
     const firstGroup = createClubGroup();
 
     track.appendChild(firstGroup);
 
-
-    // Repeat the club sequence until the group
-    // is wide enough to cover the viewport.
-
     const minimumWidth =
       carousel.clientWidth + 400;
-
 
     while (firstGroup.scrollWidth < minimumWidth) {
 
       clubs.forEach((club, index) => {
-
         firstGroup.appendChild(
           createClubCard(club, index)
         );
-
       });
 
     }
 
-
-    // Duplicate the complete group.
-
     const secondGroup = firstGroup.cloneNode(true);
 
     secondGroup.setAttribute("aria-hidden", "true");
-
     secondGroup.inert = true;
 
     track.appendChild(secondGroup);
 
-
-    // Measure the exact width of the first group.
-
-    const groupWidth =
+    groupWidth =
       firstGroup.getBoundingClientRect().width;
 
+    position = -previousProgress * groupWidth;
 
-    // Set the exact negative animation distance.
-    // This matches the CSS variable --loop-end.
-
-    track.style.setProperty(
-      "--loop-end",
-      `-${groupWidth}px`
-    );
-
-
-    // Calculate animation duration.
-
-    const duration =
-      groupWidth / movementSpeed;
-
-    track.style.setProperty(
-      "--scroll-duration",
-      `${duration}s`
-    );
-
-
-    // Force the browser to register the reset.
-
-    void track.offsetWidth;
-
-
-    // Restore the animation.
-
-    track.style.animation = "";
-
+    wrapPosition();
+    render();
   }
 
 
   // =======================================================
-  // 7. INITIALIZE
+  // 7. INTERACTION STATES
+  // =======================================================
+
+  let isDragging = false;
+  let isHovered = false;
+  let isVisible = true;
+  let isTouching = false;
+
+  let activePointerId = null;
+
+  let lastX = 0;
+  let dragDistance = 0;
+
+  let suppressClick = false;
+  let clickTimer;
+
+
+  function shouldPause() {
+
+    return (
+      isDragging ||
+      isHovered ||
+      isTouching ||
+      !isVisible
+    );
+  }
+
+
+  // =======================================================
+  // 8. AUTOMATIC MOVEMENT
+  // =======================================================
+
+  let lastTime = 0;
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  );
+
+  function animate(timestamp) {
+
+    if (!lastTime) {
+      lastTime = timestamp;
+    }
+
+    const deltaTime = Math.min(
+      (timestamp - lastTime) / 1000,
+      0.05
+    );
+
+    lastTime = timestamp;
+
+    if (!shouldPause() && !reducedMotion.matches) {
+
+      position -= AUTO_SPEED * deltaTime;
+
+      wrapPosition();
+      render();
+    }
+
+    requestAnimationFrame(animate);
+  }
+
+
+  // =======================================================
+  // 9. MOUSE HOVER
+  // =======================================================
+
+  carousel.addEventListener("mouseenter", () => {
+    isHovered = true;
+  });
+
+  carousel.addEventListener("mouseleave", () => {
+    isHovered = false;
+  });
+
+
+  // =======================================================
+  // 10. MOUSE + TOUCH DRAGGING
+  // =======================================================
+
+  carousel.addEventListener("pointerdown", (event) => {
+
+    if (
+      event.pointerType === "mouse" &&
+      event.button !== 0
+    ) {
+      return;
+    }
+
+    isDragging = true;
+    activePointerId = event.pointerId;
+
+    lastX = event.clientX;
+    dragDistance = 0;
+
+    if (event.pointerType === "touch") {
+      isTouching = true;
+    }
+
+    carousel.classList.add("is-dragging");
+
+    carousel.setPointerCapture(event.pointerId);
+  });
+
+
+  carousel.addEventListener("pointermove", (event) => {
+
+    if (
+      !isDragging ||
+      event.pointerId !== activePointerId
+    ) {
+      return;
+    }
+
+    const deltaX = event.clientX - lastX;
+
+    dragDistance += Math.abs(deltaX);
+
+    position += deltaX * DRAG_MULTIPLIER;
+
+    lastX = event.clientX;
+
+    wrapPosition();
+    render();
+  });
+
+
+  function endDragging(event) {
+
+    if (!isDragging) return;
+
+    if (
+      event &&
+      event.pointerId !== activePointerId
+    ) {
+      return;
+    }
+
+    isDragging = false;
+    isTouching = false;
+    activePointerId = null;
+
+    carousel.classList.remove("is-dragging");
+
+    if (dragDistance > 6) {
+
+      suppressClick = true;
+
+      clearTimeout(clickTimer);
+
+      clickTimer = setTimeout(() => {
+        suppressClick = false;
+      }, 250);
+
+    }
+  }
+
+
+  carousel.addEventListener("pointerup", endDragging);
+  carousel.addEventListener("pointercancel", endDragging);
+  carousel.addEventListener("lostpointercapture", endDragging);
+
+
+  // Prevent accidental navigation after dragging.
+
+  track.addEventListener("click", (event) => {
+
+    if (suppressClick) {
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      suppressClick = false;
+    }
+
+  }, true);
+
+
+  // =======================================================
+  // 11. TRACKPAD + SHIFT + MOUSE WHEEL
+  // =======================================================
+
+  carousel.addEventListener("wheel", (event) => {
+
+    let delta = 0;
+
+    if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
+      delta = event.deltaX;
+    } else if (event.shiftKey) {
+      delta = event.deltaY;
+    }
+
+    if (!delta) return;
+
+    event.preventDefault();
+
+    position -= delta * 1.5;
+
+    wrapPosition();
+    render();
+
+  }, { passive: false });
+
+
+  // =======================================================
+  // 12. PAUSE WHEN OUTSIDE THE VIEWPORT
+  // =======================================================
+
+  const visibilityObserver = new IntersectionObserver(
+    (entries) => {
+
+      entries.forEach((entry) => {
+        isVisible = entry.isIntersecting;
+      });
+
+    },
+    {
+      threshold: 0.1
+    }
+  );
+
+  visibilityObserver.observe(carousel);
+
+
+  // =======================================================
+  // 13. INITIALIZE
   // =======================================================
 
   buildCarousel();
 
+  requestAnimationFrame(animate);
+
 
   // =======================================================
-  // 8. HANDLE RESIZING
+  // 14. HANDLE RESIZING
   // =======================================================
 
   let resizeTimer;
@@ -707,9 +840,7 @@ document.addEventListener("DOMContentLoaded", () => {
     clearTimeout(resizeTimer);
 
     resizeTimer = setTimeout(() => {
-
       buildCarousel();
-
     }, 200);
 
   });
@@ -718,16 +849,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   // =======================================================
-  // 9. CLEAN UP
+  // 15. CLEAN UP
   // =======================================================
 
   window.addEventListener("beforeunload", () => {
 
     resizeObserver.disconnect();
+    visibilityObserver.disconnect();
 
     clearTimeout(resizeTimer);
+    clearTimeout(clickTimer);
 
   });
 
 });
-

@@ -4967,15 +4967,9 @@ background: radial-gradient(circle at center, #163265 0%, #0A1F44 80%, #163265 1
 
 .universe-track {
   display: flex;
-  align-items: stretch;
-
-  width: max-content;
-
-  animation:
-    universeScroll var(--scroll-duration, 30s)
-    linear infinite;
-
-  will-change: transform;
+    align-items: stretch;
+    width: max-content;
+    will-change: transform;
 }
 
 
