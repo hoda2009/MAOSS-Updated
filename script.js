@@ -356,3 +356,378 @@ document.addEventListener("DOMContentLoaded", function () {
   observer.observe(educatorsSection);
 
 });
+
+
+
+
+
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  // =======================================================
+  // 1. ELEMENTS
+  // =======================================================
+
+  const carousel = document.querySelector(".universe-carousel");
+  const track = document.getElementById("clubs-track");
+
+  if (!carousel || !track) {
+    console.error("MAOSS Carousel: Required elements not found.");
+    return;
+  }
+
+
+  // =======================================================
+  // 2. CLUB DATA
+  // Add every new club HERE — only once.
+  // =======================================================
+
+  const clubs = [
+
+    {
+      name: "Public Speaking Club",
+
+      image: "./assets/public-speaking-poster.avif",
+
+      description:
+        "Building confidence, communication, and leadership through the power of speech.",
+
+      link: "public-speaking.html"
+    },
+
+    {
+      name: "Student Exchange Club",
+
+      image: "./assets/student-exchange-club.jpg",
+
+      description:
+        "Connecting students through cultural exchange, collaboration, and shared experiences.",
+
+      link: "student-exchange.html"
+    },
+
+    {
+      name: "Career Guidance Club",
+
+      image: "./assets/career-guidance-poster.avif",
+
+      description:
+        "Exploring future pathways, discovering interests, and preparing for tomorrow's opportunities.",
+
+      link: "career-guidance.html"
+    },
+
+    {
+      name: "Matter Lab",
+
+      image: "./assets/mattered-lab-poster.avif",
+
+      description:
+        "Helping students explore programming through hands-on activities with Sphero robots.",
+
+      link: "mattered-lab.html"
+    }
+
+  ];
+
+
+  // =======================================================
+  // 3. SETTINGS
+  // =======================================================
+
+  // Movement speed in pixels per second.
+  // Higher number = faster movement.
+
+  const movementSpeed = 65;
+
+
+  // =======================================================
+  // 4. CREATE A SINGLE CLUB CARD
+  // =======================================================
+
+  function createClubCard(club, index) {
+
+    const card = document.createElement("a");
+
+    card.className = "universe-card";
+    card.href = club.link;
+
+    card.setAttribute(
+      "aria-label",
+      `Discover ${club.name}`
+    );
+
+
+    // Poster container
+
+    const poster = document.createElement("div");
+
+    poster.className = "universe-card-poster";
+
+
+    // Poster image
+
+    const image = document.createElement("img");
+
+    image.src = club.image;
+    image.alt = `${club.name} poster`;
+
+    image.loading = "eager";
+    image.decoding = "async";
+
+
+    // Report missing image files
+
+    image.addEventListener("error", () => {
+
+      console.error(
+        `MAOSS Carousel: Could not load poster: ${club.image}`
+      );
+
+    });
+
+
+    poster.appendChild(image);
+
+
+    // Card content
+
+    const content = document.createElement("div");
+
+    content.className = "universe-card-content";
+
+
+    // Club number
+
+    const number = document.createElement("span");
+
+    number.className = "universe-card-number";
+
+    number.textContent =
+      `${String(index + 1).padStart(2, "0")} / CLUB`;
+
+
+    // Club title
+
+    const title = document.createElement("h3");
+
+    title.textContent = club.name;
+
+
+    // Club description
+
+    const description = document.createElement("p");
+
+    description.textContent = club.description;
+
+
+    // Discover link
+
+    const discover = document.createElement("span");
+
+    discover.className = "universe-discover";
+
+    discover.append("Discover Club ");
+
+
+    const arrow = document.createElement("span");
+
+    arrow.textContent = "↗";
+
+    discover.appendChild(arrow);
+
+
+    // Assemble content
+
+    content.append(
+      number,
+      title,
+      description,
+      discover
+    );
+
+
+    // Assemble card
+
+    card.append(
+      poster,
+      content
+    );
+
+
+    return card;
+
+  }
+
+
+  // =======================================================
+  // 5. CREATE ONE COMPLETE CLUB GROUP
+  // =======================================================
+
+  function createClubGroup() {
+
+    const group = document.createElement("div");
+
+    group.className = "universe-group";
+
+    group.setAttribute(
+      "aria-label",
+      "MAOSS student clubs"
+    );
+
+
+    clubs.forEach((club, index) => {
+
+      group.appendChild(
+        createClubCard(club, index)
+      );
+
+    });
+
+
+    return group;
+
+  }
+
+
+  // =======================================================
+  // 6. BUILD THE SEAMLESS INFINITE TRACK
+  // =======================================================
+
+  function buildCarousel() {
+
+    if (!clubs.length || carousel.clientWidth === 0) {
+      return;
+    }
+
+
+    // Stop the previous animation.
+
+    track.style.animation = "none";
+
+
+    // Clear previous groups.
+
+    track.replaceChildren();
+
+
+    // Create the first group.
+
+    const firstGroup = createClubGroup();
+
+    track.appendChild(firstGroup);
+
+
+    // Repeat the club sequence until the group
+    // is wide enough to cover the viewport.
+
+    const minimumWidth =
+      carousel.clientWidth + 400;
+
+
+    while (firstGroup.scrollWidth < minimumWidth) {
+
+      clubs.forEach((club, index) => {
+
+        firstGroup.appendChild(
+          createClubCard(club, index)
+        );
+
+      });
+
+    }
+
+
+    // Duplicate the complete group.
+
+    const secondGroup = firstGroup.cloneNode(true);
+
+    secondGroup.setAttribute("aria-hidden", "true");
+
+    secondGroup.inert = true;
+
+    track.appendChild(secondGroup);
+
+
+    // Measure the exact width of the first group.
+
+    const groupWidth =
+      firstGroup.getBoundingClientRect().width;
+
+
+    // Set the exact negative animation distance.
+    // This matches the CSS variable --loop-end.
+
+    track.style.setProperty(
+      "--loop-end",
+      `-${groupWidth}px`
+    );
+
+
+    // Calculate animation duration.
+
+    const duration =
+      groupWidth / movementSpeed;
+
+    track.style.setProperty(
+      "--scroll-duration",
+      `${duration}s`
+    );
+
+
+    // Force the browser to register the reset.
+
+    void track.offsetWidth;
+
+
+    // Restore the animation.
+
+    track.style.animation = "";
+
+  }
+
+
+  // =======================================================
+  // 7. INITIALIZE
+  // =======================================================
+
+  buildCarousel();
+
+
+  // =======================================================
+  // 8. HANDLE RESIZING
+  // =======================================================
+
+  let resizeTimer;
+
+  const resizeObserver = new ResizeObserver(() => {
+
+    clearTimeout(resizeTimer);
+
+    resizeTimer = setTimeout(() => {
+
+      buildCarousel();
+
+    }, 200);
+
+  });
+
+  resizeObserver.observe(carousel);
+
+
+  // =======================================================
+  // 9. CLEAN UP
+  // =======================================================
+
+  window.addEventListener("beforeunload", () => {
+
+    resizeObserver.disconnect();
+
+    clearTimeout(resizeTimer);
+
+  });
+
+});
+

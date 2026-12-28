@@ -1,0 +1,833 @@
+
+/* =========================================================
+   MAOSS — STUDENT CLUB PAGES
+   Shared Design System
+   Navy · Gold · Burgundy · Cream
+========================================================= */
+
+
+/* =========================================================
+   01. GLOBAL DESIGN VARIABLES
+========================================================= */
+
+:root {
+    --club-navy: #0d2949;
+    --club-deep: #071a30;
+    --club-burgundy: #8d2e42;
+    --club-gold: #f2a93e;
+    --club-cream: #f6f3ed;
+    --club-white: #ffffff;
+
+    --club-font: 'Montserrat', sans-serif;
+}
+
+
+/* =========================================================
+   02. GLOBAL RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--club-font);
+    background: var(--club-cream);
+    color: var(--club-navy);
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   03. ANIMATED CLUB HERO
+========================================================= */
+
+
+/* =========================================================
+   01. CLUB HERO — MAOSS STAR UNIVERSE
+========================================================= */
+
+.club-hero {
+    position: relative;
+    width: 100%;
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 45%,
+            rgba(141, 46, 66, 0.20) 0%,
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(242, 169, 62, 0.12) 0%,
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #071a30 0%,
+            #0d2949 55%,
+            #071a30 100%
+        );
+}
+
+/* Subtle star field */
+
+.club-hero::before {
+    content: "";
+    position: absolute;
+    inset: -100px 0 0;
+
+    pointer-events: none;
+    z-index: -1;
+
+    background-image:
+        radial-gradient(2px 2px at 40px 60px, rgba(242, 169, 62, 0.9) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 130px 180px, rgba(255, 255, 255, 0.85) 50%, transparent 100%),
+        radial-gradient(2px 2px at 220px 100px, rgba(242, 169, 62, 0.75) 50%, transparent 100%),
+        radial-gradient(1px 1px at 300px 250px, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 170px 310px, rgba(242, 169, 62, 0.8) 50%, transparent 100%);
+
+    background-size:
+        320px 320px,
+        270px 270px,
+        380px 380px,
+        300px 300px,
+        350px 350px;
+
+    opacity: 0.65;
+
+    animation: starFall 35s linear infinite;
+}
+
+/* Occasional shooting star */
+
+.club-hero::after {
+    content: "";
+    position: absolute;
+
+    top: 18%;
+    left: -200px;
+
+    width: 180px;
+    height: 2px;
+
+    pointer-events: none;
+    z-index: 0;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(242, 169, 62, 0.15),
+        rgba(255, 255, 255, 0.95),
+        transparent
+    );
+
+    box-shadow: 0 0 12px rgba(242, 169, 62, 0.65);
+
+    transform: rotate(-25deg);
+    opacity: 0;
+
+    animation: shootingStar 9s ease-in-out infinite;
+}
+
+/* Background atmosphere */
+
+.club-hero-background {
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 65px 65px;
+}
+
+/* Golden and burgundy ambient glows */
+
+.club-hero-background::before,
+.club-hero-background::after {
+    content: "";
+    position: absolute;
+
+    width: 380px;
+    height: 380px;
+
+    border-radius: 50%;
+    filter: blur(100px);
+
+    animation: clubGlow 10s ease-in-out infinite alternate;
+}
+
+.club-hero-background::before {
+    top: -190px;
+    left: 10%;
+
+    background: rgba(242, 169, 62, 0.16);
+}
+
+.club-hero-background::after {
+    right: 5%;
+    bottom: -220px;
+
+    background: rgba(141, 46, 66, 0.23);
+
+    animation-delay: -5s;
+}
+
+/* Hero content */
+
+.club-hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: min(1100px, 90%);
+    padding: 100px 20px;
+
+    text-align: center;
+
+    animation: heroEntrance 1.2s ease both;
+}
+
+.club-hero-eyebrow {
+    margin-bottom: 22px;
+
+    color: var(--club-gold);
+
+    font-family: var(--club-font);
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.club-hero-title {
+    margin: 0;
+
+    color: var(--club-white);
+
+    font-family: var(--club-font);
+    font-size: clamp(38px, 6vw, 72px);
+    font-weight: 800;
+
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+
+    text-shadow:
+        0 0 25px rgba(242, 169, 62, 0.12),
+        0 5px 35px rgba(0, 0, 0, 0.25);
+}
+
+.club-hero-divider {
+    width: 75px;
+    height: 3px;
+
+    margin: 30px auto 0;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--club-gold),
+        transparent
+    );
+
+    box-shadow: 0 0 18px rgba(242, 169, 62, 0.5);
+}
+
+/* =========================================================
+   HERO ANIMATIONS
+========================================================= */
+
+@keyframes starFall {
+    from {
+        background-position:
+            0 0,
+            0 0,
+            0 0,
+            0 0,
+            0 0;
+    }
+
+    to {
+        background-position:
+            0 320px,
+            0 270px,
+            0 380px,
+            0 300px,
+            0 350px;
+    }
+}
+
+@keyframes shootingStar {
+    0%, 65% {
+        left: -200px;
+        top: 18%;
+        opacity: 0;
+    }
+
+    68% {
+        opacity: 0.9;
+    }
+
+    78% {
+        left: 110%;
+        top: 55%;
+        opacity: 0;
+    }
+
+    100% {
+        left: 110%;
+        opacity: 0;
+    }
+}
+
+@keyframes clubGlow {
+    from {
+        transform: scale(0.9);
+        opacity: 0.65;
+    }
+
+    to {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+
+@keyframes heroEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .club-hero::before,
+    .club-hero::after,
+    .club-hero-background::before,
+    .club-hero-background::after,
+    .club-hero-content {
+        animation: none;
+    }
+}
+
+/* CLUB TITLE */
+
+.club-hero-title {
+    color: var(--club-white);
+
+    font-size: clamp(38px, 6vw, 76px);
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: -2px;
+
+    text-wrap: balance;
+}
+
+
+/* GOLD DIVIDER */
+
+.club-hero-divider {
+    width: 75px;
+    height: 3px;
+
+    margin: 35px auto 0;
+
+    border-radius: 10px;
+
+    background: var(--club-gold);
+
+    box-shadow: 0 0 20px rgba(242, 169, 62, 0.45);
+}
+
+
+/* HERO ANIMATIONS */
+
+@keyframes clubGlow {
+
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+
+    to {
+        transform: translate(-35px, 30px) scale(1.2);
+    }
+
+}
+
+@keyframes heroEntrance {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   04. CLUB INTRODUCTION
+========================================================= */
+
+.club-introduction {
+    width: min(1200px, 88%);
+
+    margin: 0 auto;
+
+    padding: 110px 0;
+
+    display: grid;
+
+    grid-template-columns: 1.15fr 0.85fr;
+
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+/* INTRODUCTION TEXT */
+
+.club-introduction-content {
+    max-width: 620px;
+}
+
+.club-section-eyebrow {
+    margin-bottom: 18px;
+
+    color: var(--club-burgundy);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+
+.club-section-title {
+    margin-bottom: 28px;
+
+    color: var(--club-navy);
+
+    font-size: clamp(30px, 4vw, 46px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: -1px;
+}
+
+
+.club-description {
+    color: #526174;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    line-height: 2;
+
+}
+
+
+/* CLUB POSTER */
+
+.club-poster-container {
+    position: relative;
+
+    width: 100%;
+    max-width: 420px;
+
+    justify-self: end;
+
+    padding: 12px;
+
+    background: var(--club-white);
+
+    border: 1px solid rgba(13, 41, 73, 0.08);
+
+    box-shadow:
+        0 25px 60px rgba(7, 26, 48, 0.12);
+}
+
+
+.club-poster {
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* =========================================================
+   05. ACTIVITIES SECTION
+========================================================= */
+
+.club-activities {
+    padding: 100px 6% 120px;
+
+    background: var(--club-white);
+}
+
+
+/* ACTIVITIES HEADING */
+
+.club-activities-heading {
+    max-width: 750px;
+
+    margin: 0 auto 60px;
+
+    text-align: center;
+}
+
+
+.club-activities-heading .club-section-title {
+    margin-bottom: 18px;
+}
+
+
+.club-activities-description {
+    color: #647184;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+
+/* PHOTO GALLERY */
+
+.club-gallery {
+    width: min(1250px, 100%);
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+/* GALLERY ITEMS */
+
+.club-gallery-item {
+    position: relative;
+
+    overflow: hidden;
+
+    aspect-ratio: 4 / 3;
+
+    background: var(--club-cream);
+
+    border-radius: 5px;
+
+    box-shadow:
+        0 12px 35px rgba(7, 26, 48, 0.10);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+
+.club-gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+
+.club-gallery-item:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 20px 45px rgba(7, 26, 48, 0.16);
+}
+
+
+.club-gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   06. CLUB FOOTER
+========================================================= */
+
+.club-footer {
+    position: relative;
+
+    padding: 85px 20px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 100%,
+            rgba(242, 169, 62, 0.10),
+            transparent 50%
+        ),
+        var(--club-deep);
+}
+
+
+.club-footer-eyebrow {
+    margin-bottom: 20px;
+
+    color: var(--club-gold);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+
+.club-footer h2 {
+    margin-bottom: 35px;
+
+    color: var(--club-white);
+
+    font-size: clamp(22px, 3vw, 34px);
+
+    font-weight: 700;
+}
+
+
+.club-back-link {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    color: var(--club-deep);
+
+    background: var(--club-gold);
+
+    border: 1px solid var(--club-gold);
+
+    border-radius: 3px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.club-back-link:hover {
+    color: var(--club-gold);
+
+    background: transparent;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   07. TABLET RESPONSIVENESS
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .club-hero {
+        min-height: 420px;
+    }
+
+    .club-introduction {
+        grid-template-columns: 1fr 0.8fr;
+
+        gap: 40px;
+
+        padding: 85px 0;
+    }
+
+    .club-poster-container {
+        max-width: 340px;
+    }
+
+    .club-gallery {
+        gap: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   08. MOBILE RESPONSIVENESS
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .club-hero {
+        min-height: 350px;
+    }
+
+    .club-hero-content {
+        padding: 80px 15px;
+    }
+
+    .club-hero-eyebrow {
+        font-size: 9px;
+
+        letter-spacing: 2.5px;
+
+        margin-bottom: 20px;
+    }
+
+    .club-hero-title {
+        font-size: clamp(34px, 9vw, 48px);
+
+        letter-spacing: -1px;
+    }
+
+    .club-hero-divider {
+        margin-top: 25px;
+    }
+
+
+    /* INTRODUCTION */
+
+    .club-introduction {
+        width: 88%;
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 75px 0;
+    }
+
+    .club-introduction-content {
+        max-width: 100%;
+    }
+
+    .club-section-title {
+        font-size: 32px;
+    }
+
+    .club-description {
+        font-size: 14px;
+
+        line-height: 1.9;
+    }
+
+    .club-poster-container {
+        width: 100%;
+
+        max-width: 380px;
+
+        justify-self: center;
+    }
+
+
+    /* ACTIVITIES */
+
+    .club-activities {
+        padding: 75px 6% 85px;
+    }
+
+    .club-activities-heading {
+        margin-bottom: 40px;
+    }
+
+    .club-gallery {
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+    }
+
+    .club-gallery-item {
+        aspect-ratio: 4 / 3;
+    }
+
+
+    /* FOOTER */
+
+    .club-footer {
+        padding: 70px 18px;
+    }
+
+}
+
+
+/* =========================================================
+   09. REDUCED MOTION ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}

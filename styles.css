@@ -4786,3 +4786,589 @@ background: radial-gradient(circle at center, #163265 0%, #0A1F44 80%, #163265 1
   }
 
 }
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   MAOSS STUDENT UNIVERSE
+   FUTURISTIC INFINITE CLUB CAROUSEL
+========================================================= */
+
+.student-universe {
+  --universe-navy: #0d2949;
+  --universe-deep: #071a30;
+  --universe-burgundy: #8d2e42;
+  --universe-gold: #f2a93e;
+  --universe-cream: #f6f3ed;
+
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+
+  padding: 110px 0 85px;
+
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(242, 169, 62, 0.13),
+      transparent 48%
+    ),
+    radial-gradient(
+      circle at 8% 75%,
+      rgba(141, 46, 66, 0.16),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #071a30,
+      #0d2949 60%,
+      #091d34
+    );
+}
+
+
+/* =========================================================
+   SUBTLE BACKGROUND LIGHT
+========================================================= */
+
+.student-universe::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  opacity: 0.18;
+
+  background-image:
+    linear-gradient(
+      rgba(255,255,255,0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,0.035) 1px,
+      transparent 1px
+    );
+
+  background-size: 55px 55px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black,
+    transparent 90%
+  );
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.universe-heading {
+  position: relative;
+  z-index: 1;
+
+  width: calc(100% - 60px);
+  max-width: 1050px;
+
+  margin: 0 auto 65px;
+
+  text-align: center;
+}
+
+.universe-eyebrow {
+  margin: 0 0 20px;
+
+  color: var(--universe-gold);
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.universe-heading h2 {
+  margin: 0 auto 22px;
+
+  color: #ffffff;
+
+  font-size: clamp(2.2rem, 4.5vw, 4rem);
+  font-weight: 600;
+
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+
+.universe-heading h2 span {
+  display: block;
+
+  color: var(--universe-gold);
+}
+
+.universe-description {
+  max-width: 650px;
+
+  margin: 0 auto;
+
+  color: rgba(255,255,255,0.72);
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   CAROUSEL VIEWPORT
+========================================================= */
+
+.universe-carousel {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  overflow: hidden;
+
+  padding: 20px 0 35px;
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 6%,
+    black 94%,
+    transparent 100%
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 6%,
+    black 94%,
+    transparent 100%
+  );
+}
+
+
+/* =========================================================
+   TRACK
+   ANIMATION DISTANCE SET BY JAVASCRIPT
+========================================================= */
+
+.universe-track {
+  display: flex;
+  align-items: stretch;
+
+  width: max-content;
+
+  animation:
+    universeScroll var(--scroll-duration, 30s)
+    linear infinite;
+
+  will-change: transform;
+}
+
+
+/* =========================================================
+   CLUB GROUP
+========================================================= */
+
+.universe-group {
+  display: flex;
+  align-items: stretch;
+
+  flex: 0 0 auto;
+
+  gap: 25px;
+  padding-right: 25px;
+}
+
+
+/* =========================================================
+   CLUB CARD
+========================================================= */
+
+.universe-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  flex: 0 0 335px;
+
+  min-height: 510px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(242,169,62,0.27);
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  color: var(--universe-navy);
+  text-decoration: none;
+
+  box-shadow:
+    0 15px 45px rgba(0,0,0,0.22),
+    inset 0 1px 0 rgba(255,255,255,0.8);
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+
+/* =========================================================
+   POSTER
+========================================================= */
+
+.universe-card-poster {
+  position: relative;
+
+  width: 100%;
+  height: 300px;
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--universe-cream);
+}
+
+.universe-card-poster img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.5s ease;
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.universe-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  flex: 1;
+
+  padding: 25px 26px 27px;
+}
+
+.universe-card-number {
+  margin-bottom: 13px;
+
+  color: var(--universe-burgundy);
+
+  font-size: 10px;
+  font-weight: 800;
+
+  letter-spacing: 0.16em;
+}
+
+.universe-card-content h3 {
+  margin: 0 0 12px;
+
+  color: var(--universe-navy);
+
+  font-size: 21px;
+  font-weight: 700;
+
+  line-height: 1.3;
+}
+
+.universe-card-content p {
+  margin: 0;
+
+  color: #64758a;
+
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   DISCOVER LINK
+========================================================= */
+
+.universe-discover {
+  display: inline-flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-top: auto;
+  padding-top: 22px;
+
+  color: var(--universe-burgundy);
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 0.04em;
+}
+
+.universe-discover span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 27px;
+  height: 27px;
+
+  border-radius: 50%;
+
+  background: var(--universe-gold);
+  color: var(--universe-navy);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+
+/* =========================================================
+   HOVER EFFECTS
+========================================================= */
+
+.universe-card:hover {
+  transform: translateY(-9px);
+
+  border-color: var(--universe-gold);
+
+  box-shadow:
+    0 25px 55px rgba(0,0,0,0.32),
+    0 0 25px rgba(242,169,62,0.13);
+}
+
+.universe-card:hover .universe-card-poster img {
+  transform: scale(1.035);
+}
+
+.universe-card:hover .universe-discover span {
+  transform: translate(3px, -3px);
+
+  background: var(--universe-burgundy);
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   INFINITE MOVEMENT — RIGHT TO LEFT
+========================================================= */
+
+@keyframes universeScroll {
+
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(var(--loop-end));
+  }
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.universe-footer {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 22px;
+
+  margin: 35px auto 0;
+  padding: 0 20px;
+}
+
+.universe-footer p {
+  margin: 0;
+
+  color: rgba(255,255,255,0.65);
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+
+  text-align: center;
+}
+
+.universe-footer span {
+  width: 55px;
+  height: 1px;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--universe-gold)
+  );
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .student-universe {
+    padding: 85px 0 75px;
+  }
+
+  .universe-heading {
+    margin-bottom: 45px;
+  }
+
+  .universe-card {
+    flex-basis: 310px;
+    min-height: 490px;
+  }
+
+  .universe-card-poster {
+    height: 280px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .student-universe {
+    padding: 70px 0 65px;
+  }
+
+  .universe-heading {
+    width: calc(100% - 40px);
+    margin-bottom: 35px;
+  }
+
+  .universe-description {
+    font-size: 13px;
+  }
+
+  .universe-carousel {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 4%,
+      black 96%,
+      transparent
+    );
+
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      black 4%,
+      black 96%,
+      transparent
+    );
+  }
+
+  .universe-group {
+    gap: 18px;
+    padding-right: 18px;
+  }
+
+  .universe-card {
+    flex-basis: 275px;
+    min-height: 460px;
+
+    border-radius: 16px;
+  }
+
+  .universe-card-poster {
+    height: 255px;
+  }
+
+  .universe-card-content {
+    padding: 21px;
+  }
+
+  .universe-card-content h3 {
+    font-size: 19px;
+  }
+
+  .universe-card-content p {
+    font-size: 12px;
+  }
+
+  .universe-footer {
+    gap: 12px;
+  }
+
+  .universe-footer p {
+    font-size: 8px;
+    letter-spacing: 0.12em;
+  }
+
+  .universe-footer span {
+    width: 25px;
+  }
+
+}
+
+
+/* =========================================================
+   PAUSE CAROUSEL ON HOVER
+========================================================= */
+
+@media (hover: hover) and (pointer: fine) {
+
+  .universe-carousel:hover .universe-track {
+    animation-play-state: paused;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .universe-track {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .universe-card,
+  .universe-card-poster img,
+  .universe-discover span {
+    transition: none !important;
+  }
+
+}
