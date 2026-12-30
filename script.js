@@ -863,3 +863,64 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
+
+
+
+/* =========================================
+   LAZY LOAD INSTAGRAM EMBED
+========================================= */
+
+const instagramSection = document.getElementById("steamInstagram");
+
+if (instagramSection) {
+
+    let instagramLoaded = false;
+
+    function loadInstagram() {
+
+        if (instagramLoaded) return;
+
+        instagramLoaded = true;
+
+        const script = document.createElement("script");
+
+        script.src = "https://www.instagram.com/embed.js";
+        script.async = true;
+
+        script.onload = () => {
+
+            if (window.instgrm && window.instgrm.Embeds) {
+                window.instgrm.Embeds.process();
+            }
+
+        };
+
+        document.body.appendChild(script);
+
+    }
+
+    if ("IntersectionObserver" in window) {
+
+        const observer = new IntersectionObserver((entries) => {
+
+            if (entries[0].isIntersecting) {
+
+                loadInstagram();
+                observer.disconnect();
+
+            }
+
+        }, {
+            rootMargin: "500px 0px"
+        });
+
+        observer.observe(instagramSection);
+
+    } else {
+
+        loadInstagram();
+
+    }
+
+}

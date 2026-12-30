@@ -11083,3 +11083,195 @@ font-family:'Montserrat', sans-serif;
     }
 
 }
+
+
+
+/* =========================================================
+   STEAM LAB — AUB UNIVERSITY VISIT
+========================================================= */
+
+.steam-visit {
+    position: relative;
+    padding: 110px 0;
+    background: #f7f8fa;
+    font-family: 'Montserrat', sans-serif;
+    overflow: hidden;
+}
+
+.steam-visit-inner {
+    width: calc(100% - 308px);
+    max-width: 1530px;
+    margin: 0 auto;
+}
+
+
+/* SECTION HEADING */
+
+.steam-visit-header {
+    max-width: 780px;
+    margin-bottom: 65px;
+}
+
+.steam-visit-eyebrow {
+    color: #d9a928;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+}
+
+.steam-visit-header h2 {
+    color: #0d2949;
+    font-size: clamp(34px, 4vw, 56px);
+    line-height: 1.18;
+    font-weight: 700;
+    margin: 0 0 22px;
+}
+
+.steam-visit-header h2 span {
+    color: #d9a928;
+}
+
+.steam-visit-intro {
+    color: #58718f;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 650px;
+    margin: 0;
+}
+
+
+/* MAIN CONTENT */
+
+.steam-visit-content {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 0.9fr)
+        minmax(0, 1.1fr);
+    align-items: center;
+    gap: 85px;
+}
+
+
+/* INSTAGRAM VIDEO */
+
+.steam-visit-video {
+    width: 100%;
+    max-width: 540px;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.steam-visit-video-inner {
+    width: 100%;
+    min-width: 0;
+}
+
+.steam-visit-video .instagram-media {
+    width: 100% !important;
+    max-width: 540px !important;
+    min-width: 326px !important;
+    margin: 0 auto !important;
+}
+
+
+/* DESCRIPTION */
+
+.steam-visit-description {
+    max-width: 570px;
+}
+
+.steam-visit-label {
+    display: inline-block;
+    color: #d9a928;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.steam-visit-description h3 {
+    color: #0d2949;
+    font-size: clamp(25px, 2.5vw, 35px);
+    line-height: 1.35;
+    font-weight: 700;
+    margin: 0 0 24px;
+}
+
+.steam-visit-description p {
+    color: #526275;
+    font-size: 14px;
+    line-height: 1.95;
+    margin: 0 0 18px;
+}
+
+
+/* INSTAGRAM LINK */
+
+.steam-visit-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+    padding-bottom: 9px;
+    color: #0d2949;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-bottom: 1px solid #d9a928;
+    transition: color 0.3s ease;
+}
+
+.steam-visit-link:hover {
+    color: #d9a928;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+    .steam-visit-inner {
+        width: calc(100% - 80px);
+    }
+
+    .steam-visit-content {
+        gap: 45px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .steam-visit {
+        padding: 75px 0;
+    }
+
+    .steam-visit-inner {
+        width: calc(100% - 40px);
+    }
+
+    .steam-visit-header {
+        margin-bottom: 40px;
+    }
+
+    .steam-visit-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .steam-visit-video {
+        width: 100%;
+        max-width: 540px;
+    }
+
+    .steam-visit-description {
+        max-width: 100%;
+    }
+
+}
