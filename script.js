@@ -2,7 +2,7 @@ const navToggle = document.getElementById('navToggle');
 const navPanel = document.getElementById('navPanel');
 const navBackdrop = document.getElementById('navBackdrop');
 
-function openNav(){
+/*function openNav(){
   navPanel.classList.add('is-open');
   navBackdrop.classList.add('is-open');
   navToggle.classList.add('is-open');
@@ -20,7 +20,37 @@ function closeNav(){
   navToggle.setAttribute('aria-label', 'Open menu');
   navPanel.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
+}*/
+function openNav(){
+  navPanel.classList.add('is-open');
+  navBackdrop.classList.add('is-open');
+  navToggle.classList.add('is-open');
+
+  navToggle.setAttribute('aria-expanded', 'true');
+  navToggle.setAttribute('aria-label', 'Close menu');
+
+  navPanel.setAttribute('aria-hidden', 'false');
+  navPanel.removeAttribute('inert');
+
+  document.body.style.overflow = 'hidden';
 }
+
+
+
+function closeNav(){
+  navPanel.classList.remove('is-open');
+  navBackdrop.classList.remove('is-open');
+  navToggle.classList.remove('is-open');
+
+  navToggle.setAttribute('aria-expanded', 'false');
+  navToggle.setAttribute('aria-label', 'Open menu');
+
+  navPanel.setAttribute('aria-hidden', 'true');
+  navPanel.setAttribute('inert', '');
+
+  document.body.style.overflow = '';
+}
+
 
 navToggle.addEventListener('click', () => {
   navPanel.classList.contains('is-open') ? closeNav() : openNav();
