@@ -448,6 +448,14 @@ document.addEventListener("DOMContentLoaded", () => {
         "Helping students explore programming through hands-on activities with Sphero robots.",
       link: "mattered-lab.html"
     }
+    ,
+  {
+    name: "Curious Minds Club",
+    image: "./assets/CuriousMinds.avif",
+    description:
+        "Turning curiosity into discovery through hands-on experiments, logical puzzles, competitions, and creative challenges.",
+    link: "curiousminds.html"
+},
 
   ];
 

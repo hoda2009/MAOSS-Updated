@@ -4508,10 +4508,8 @@ font-family:'Montserrat', sans-serif;
 ========================================================= */
 
 .tuition-card-gold {
-  background: #f5b91b;
-
-  color: #0d2949;
-}
+    background: #840132;
+    color: #ffffff;}
 
 
 /* =========================================================
@@ -4544,8 +4542,9 @@ font-family:'Montserrat', sans-serif;
 /* Gold label */
 
 .tuition-card-gold .tuition-label {
-  color: #0d2949;
+    color: #f5b91b;
 }
+
 
 
 /* =========================================================
@@ -4593,7 +4592,8 @@ font-family:'Montserrat', sans-serif;
 /* Gold accent */
 
 .tuition-card-gold h3::after {
-  background: #0d2949;
+    background: #f5b91b;
+
 }
 
 
@@ -4629,7 +4629,7 @@ font-family:'Montserrat', sans-serif;
 /* Gold text */
 
 .tuition-card-gold .tuition-card-content p {
-  color: #243d58;
+ color: #d6e1ec;
 }
 
 
@@ -4647,7 +4647,7 @@ font-family:'Montserrat', sans-serif;
 .tuition-contact h4 {
   margin: 0 0 12px;
 
-  color: #0d2949;
+   color: #f5b91b;
 
   font-size: 19px;
   font-weight: 600;
@@ -4657,8 +4657,8 @@ font-family:'Montserrat', sans-serif;
 
 .tuition-contact > p {
   margin: 0 0 20px;
-
-  color: #243d58;
+ color: #d6e1ec;
+ 
 
   font-size: 15px;
   line-height: 1.7;
@@ -4678,8 +4678,8 @@ font-family:'Montserrat', sans-serif;
 }
 
 .tuition-contact-details span {
-  color: #0d2949;
 
+  color: #d6e1ec;
   font-size: 14px;
   font-weight: 500;
 
@@ -4841,7 +4841,7 @@ font-family:'Montserrat', sans-serif;
     #1d5275 0%,
     #2d8da1 100%
   )*/;
-  background:linear-gradient(110deg, rgb(13 41 73) 0%, #bcba60 190%
+  background:linear-gradient(110deg, rgb(13 41 73) 0%, #e98383 190%
 100%);
 
 
